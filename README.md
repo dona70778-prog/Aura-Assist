@@ -4,6 +4,10 @@
 
 **Guida illustrata per tecnici della climatizzazione.** Parti dal sintomo, osserva i dettagli e scegli la verifica successiva in base a quello che trovi.
 
+**[Apri Aura Assist su iPhone](https://dona70778-prog.github.io/Aura-Assist/iphone/)** · [Scarica per Android](https://github.com/dona70778-prog/Aura-Assist/releases/latest)
+
+Su iPhone, apri il link in Safari e scegli **Condividi → Aggiungi alla schermata Home**. Al primo avvio, resta online finché appare «Cataloghi e mappe pronti anche senza rete». Il catalogo è in italiano e inglese; le tavole illustrate sono in italiano.
+
 - **15 percorsi offline** con primi piani, esiti condizionali e riferimenti ai manuali del produttore.
 - **Ricerca per sintomo e categoria**: raffreddamento, riscaldamento, condensa, rumore, qualità dell’aria e comandi.
 - **Italiano e inglese** nell’app Android, incluse le diagnosi.

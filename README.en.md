@@ -4,6 +4,10 @@
 
 **An illustrated troubleshooting guide for air-conditioning technicians.** Start with a symptom, follow the visual checks and choose the next step from what you actually observe.
 
+**[Open Aura Assist on iPhone](https://dona70778-prog.github.io/Aura-Assist/iphone/)** · [Download for Android](https://github.com/dona70778-prog/Aura-Assist/releases/latest)
+
+On iPhone, open the link in Safari and select **Share → Add to Home Screen**. On first launch, stay online until you see “Catalogues and maps are ready offline.” The catalogue is available in Italian and English; the illustrated sheets are in Italian.
+
 - **15 offline diagnostic paths** with annotated details, conditional outcomes and manufacturer references.
 - **Search and categories** for cooling, heating, drainage, noise, air quality and controls.
 - **Italian and English** in the Android app, including the illustrated paths.
