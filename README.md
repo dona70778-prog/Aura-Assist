@@ -15,6 +15,24 @@
 
 `App-Android/` contiene l’app Flutter e i cataloghi offline. La firma resta sul PC. Build, identità del pacchetto e aggiornamento del contenuto sono documentati in [App-Android/README.md](App-Android/README.md).
 
+## Galleria
+
+**Catalogo con ricerca e categorie.** La scheda sul ghiaccio distingue la brina sulla batteria da un accumulo che rimane dopo lo sbrinamento.
+
+[<img src="docs/immagini/catalogo.webp" alt="Catalogo di Aura Assist: ricerca dei sintomi e scheda sul ghiaccio dell'unità esterna" width="940">](docs/immagini/catalogo.webp)
+
+**Un controllo alla volta.** Nella diagnosi della perdita si vede prima lo spaccato dello split, poi il punto esatto da osservare. Sotto, la stessa scheda nelle due lingue.
+
+| Italiano | English |
+|:---:|:---:|
+| [<img src="docs/immagini/condensa-it.webp" alt="Percorso italiano: Gocciola dallo split, con spaccato e primo piano della goccia" width="350">](docs/immagini/condensa-it.webp) | [<img src="docs/immagini/condensate-en.webp" alt="English diagnosis: Indoor unit drips, with a cutaway and a close-up of the drip" width="350">](docs/immagini/condensate-en.webp) |
+
+**Tavola tecnica originale.** Uno spaccato dell’unità esterna con confronto tra mandata libera e possibile ricircolo dell’aria.
+
+[<img src="Tavole/Aura-Assist-mappa-confronto.png" alt="Tavola illustrata: si ferma nelle ore più calde, spaccato annotato e tre verifiche" width="650">](Tavole/Aura-Assist-mappa-confronto.png)
+
+Le schermate sono catture del catalogo a larghezza desktop e telefono. Le tavole sono esempi indicativi: per misure e procedure fa fede il manuale del modello.
+
 ## Da dove partire
 
 - `Prototipo/Aura-Assist-catalogo-15.html`: interfaccia approvata, 15 diagnosi con percorsi a tappe, ricerca e filtri; collaudata su mobile (390 px) e desktop (1280 px) con 98 esiti.
