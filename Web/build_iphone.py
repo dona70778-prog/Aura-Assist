@@ -2,22 +2,24 @@ from pathlib import Path
 from hashlib import sha256
 from PIL import Image,ImageOps
 import json,re,shutil
+from english_maps import generate,nav,read_cases
 root=Path(__file__).resolve().parents[1]
 src=root/'App-Android/assets'
 out=root/'docs/iphone'
 out.mkdir(parents=True,exist_ok=True)
-for path in ('index.html','home.js','home.css'):
+for path in ('index.html','home.js','home.css','language.js'):
  shutil.copyfile(Path(__file__).parent/path,out/path)
 shutil.copytree(src/'mappe-stile',out/'mappe-stile',dirs_exist_ok=True)
-def add_home(orig,dest,link):
+def add_home(orig,dest,home,other,lang):
  s=orig.read_text(encoding='utf-8')
  m=re.search(r'<body\b[^>]*>',s,re.I)
  assert m,orig
- nav=f'<nav aria-label="Aura Assist" style="max-width:1200px;margin:0 auto;padding:10px 18px;font:700 16px system-ui"><a style="color:#165a7d;display:inline-flex;min-height:44px;align-items:center" href="{link}">&larr; Aura Assist</a></nav>'
- dest.write_text(s[:m.end()]+nav+s[m.end():],encoding='utf-8')
-for name in ('catalogo-15.html','catalogo-15-en.html'):
- add_home(src/name,out/name,'./')
-add_home(src/'mappe-stile/index.html',out/'mappe-stile/index.html','../')
+ dest.write_text(s[:m.end()]+nav(home,other,lang)+s[m.end():],encoding='utf-8')
+for lang,name,other in (('it','catalogo-15.html','catalogo-15-en.html'),('en','catalogo-15-en.html','catalogo-15.html')):
+ add_home(src/name,out/name,'./',other,lang)
+for orig in sorted((src/'mappe-stile').glob('*.html')):
+ add_home(orig,out/'mappe-stile'/orig.name,'../',orig.stem+'-en.html','it')
+generate(src/'mappe-stile',out/'mappe-stile',read_cases(src/'catalogo-15-en.html'))
 im=Image.open(root/'Grafica/Aura-Assist-logo-metallizzato.png').convert('RGB')
 for name,dim in (('touch.png',180),('icon-192.png',192),('icon-512.png',512)):
  ImageOps.fit(im,(dim,dim),Image.Resampling.LANCZOS).save(out/name,optimize=True)
