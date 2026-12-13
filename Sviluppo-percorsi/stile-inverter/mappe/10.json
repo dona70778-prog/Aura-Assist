@@ -1,0 +1,85 @@
+{
+  "numero": "10",
+  "area": "Comandi",
+  "sezioneA": "A · Dove guardare, senza smontare",
+  "kicker": "Diagnosi 10 / Comandi",
+  "titolo": "Il telecomando non comanda lo split",
+  "sottotitolo": "Comando e ricezione · dal sintomo alla prossima osservazione",
+  "intro": "Lo schermo del telecomando acceso non prova che lo split riceva il comando. Parti dal comando, poi verifica la ricezione.",
+  "cosa": {
+    "testo": "Il display del telecomando risponde ma lo split non reagisce. La tavola indica <b>dove guardare</b>, non quale pezzo sostituire.",
+    "nota": "Tavola generica: non è lo schema di un costruttore."
+  },
+  "indizio": {
+    "testo": "Un display attivo non conferma che il segnale raggiunga il ricevitore. Separa comando e unità.",
+    "nota": "Se il display è spento o tenue, parti dalle pile. Se cambia ma l'unità non reagisce, passa alla ricezione."
+  },
+  "spaccato": {
+    "img": "img/10-spaccato.jpg",
+    "alt": "Area di osservazione: telecomando e unità interna generici"
+  },
+  "componenti": [
+    { "lettera": "A", "nome": "Telecomando", "descr": "Display, tasti e vano pile.", "x": 0.25, "y": 0.3, "lato": "sx" },
+    { "lettera": "B", "nome": "Ricevitore", "descr": "Sull'unità interna, riceve l'infrarosso.", "x": 0.75, "y": 0.25, "lato": "dx" },
+    { "lettera": "C", "nome": "Spia unità", "descr": "Segnala ricezione e stato.", "x": 0.7, "y": 0.6, "lato": "dx" },
+    { "lettera": "D", "nome": "Altro comando", "descr": "Per confronto, se disponibile.", "x": 0.3, "y": 0.7, "lato": "sx" }
+  ],
+  "confronto": null,
+  "verifiche": {
+    "titolo": "B · Tre verifiche, una alla volta",
+    "voci": [
+      {
+        "n": 1,
+        "occhiello": "Comando",
+        "titolo": "Il display risponde normalmente ai tasti?",
+        "testo": "Se è un telecomando a pile, controlla display, tipo di pile e polarità secondo il manuale.",
+        "img": "img/10-v1.jpg",
+        "alt": "Vano pile di un telecomando generico: controlla il tipo e la polarità previsti",
+        "crop": "tall"
+      },
+      {
+        "n": 2,
+        "occhiello": "Ricezione",
+        "titolo": "Il segnale raggiunge l'unità?",
+        "testo": "Per un telecomando a infrarossi, prova un solo comando normale da posizione diretta e senza ostacoli.",
+        "img": "img/10-v2.jpg",
+        "alt": "Telecomando a infrarossi: confronta orientamento e percorso con il manuale"
+      },
+      {
+        "n": 3,
+        "occhiello": "Confronto",
+        "titolo": "Lo split risponde a un altro comando già abilitato?",
+        "testo": "Se c'è già un comando compatibile configurato, osserva se funziona. Non aprire l'unità.",
+        "img": "img/10-v3.jpg",
+        "alt": "Il riscontro può essere visivo: controlla quale indicazione prevede il modello"
+      }
+    ]
+  },
+  "tabella": {
+    "titolo": "C · Se osservi → verifica successiva",
+    "intestazioni": ["Se osservi", "Verifica successiva"],
+    "righe": [
+      ["Display spento, tenue o non cambia", "Parte dal telecomando: controlla le pile del tipo corretto. Se il display torna attivo ma lo split non risponde, verifica la ricezione."],
+      ["Il display cambia, ma l'unità non reagisce", "Passa a guardare la ricezione: annota quale comando non viene eseguito."],
+      ["Cambia una spia o la modalità visibile", "Ricezione almeno in questo tentativo. Se il comando è arrivato ma il ciclo resta fermo, usa «Si accende ma non parte»."],
+      ["Nessun riscontro osservabile", "Verifica quali altri comandi risultano attivi. Separare telecomando e unità evita di attribuire subito il difetto alla scheda."],
+      ["Risponde a un altro comando", "Isola il problema al primo percorso di comando. Verifica compatibilità e ricezione secondo il manuale prima di sostituire parti."],
+      ["Non risponde o non ho un altro comando", "Documenta l'incertezza: annota modello, comando usato e segnali osservati; non dare la scheda per guasta."]
+    ]
+  },
+  "checklist": {
+    "titolo": "Da raccogliere prima di decidere",
+    "voci": [
+      "Tipo e stato delle pile del telecomando.",
+      "Foto del vano pile e della polarità.",
+      "Modello esatto di telecomando e unità interna.",
+      "Se c'è un altro comando: se funziona o no."
+    ]
+  },
+  "limite": {
+    "titolo": "Il limite della tavola",
+    "testo": "L'assenza di riscontro non identifica da sola se il difetto è nel telecomando, nel ricevitore o nella scheda. Se il comportamento si ripete, serve la procedura del modello.",
+    "nota": "Riferimento di struttura: mappa 10 approvata. Dati di modello: manuale del costruttore."
+  },
+  "avvertenza": "Non aprire lo split e non bypassare il ricevitore o le protezioni. Non fare accoppiamenti o reset di prova."
+}

@@ -1,0 +1,95 @@
+{
+  "numero": "08",
+  "area": "Rumore",
+  "sezioneA": "A · Dove guardare, senza smontare",
+  "kicker": "Diagnosi 08 / Rumore",
+  "titolo": "Fa rumore durante il ciclo",
+  "sottotitolo": "Unità esterna/inverter · dal sintomo alla prossima osservazione",
+  "intro": "Conta da dove arriva il rumore, in quale fase compare e se è nuovo o in aumento.",
+  "cosa": {
+    "testo": "L'impianto fa un rumore insolito durante il funzionamento. La tavola indica <b>dove guardare</b>, non quale pezzo sostituire.",
+    "nota": "Tavola generica: non è lo schema di un costruttore."
+  },
+  "indizio": {
+    "testo": "Il rumore è il dato da leggere, non ancora il guasto: zona, momento e contesto restringono le cause.",
+    "nota": "Annota provenienza (interna/esterna), fase (avvio, regime, sbrinamento, stop) e se ci sono anche spie o calo resa."
+  },
+  "spaccato": {
+    "img": "img/08-spaccato.jpg",
+    "alt": "Spaccato realistico dell'unità esterna con ventola, compressore, batteria e appoggi antivibranti"
+  },
+  "componenti": [
+    { "lettera": "A", "nome": "Ventola esterna", "descr": "Può sbattere, vibrare o sfregare.", "x": 0.3, "y": 0.4, "lato": "sx" },
+    { "lettera": "B", "nome": "Compressore", "descr": "Fonte vibrazioni e rumore meccanico.", "x": 0.6, "y": 0.75, "lato": "sx" },
+    { "lettera": "C", "nome": "Appoggi antivibranti", "descr": "Se ceduti trasmettono vibrazioni alla struttura.", "x": 0.45, "y": 0.9, "lato": "sx" },
+    { "lettera": "D", "nome": "Tubi refrigerante", "descr": "Possono vibrare o battere su lamiera.", "x": 0.8, "y": 0.55, "lato": "dx" }
+  ],
+  "confronto": {
+    "titolo": "A1 · Rumore: ventola vs compressore vs struttura",
+    "tipo": "aria",
+    "sinistra": { "titolo": "Rumore ventola (aria/meccanico)", "testo": "Sibilo, fruscio, colpo periodico: pale sporche, corpo estraneo, cuscinetto o supporto allentato." },
+    "destra": { "titolo": "Rumore compressore/struttura (vibrazione)", "testo": "Ronzio grave, battito, metallico: compressore usurato, antivibranti ceduti, tubi su lamiera." },
+    "nota": "provenienza e tipo rumore guidano la verifica; confronta con manuale servizio. Disegno concettuale, non in scala.",
+    "fonte": "Mitsubishi Electric MSZ-AP · rumori e condizioni di arresto"
+  },
+  "verifiche": {
+    "titolo": "B · Tre verifiche, una alla volta",
+    "voci": [
+      {
+        "n": 1,
+        "occhiello": "Origine",
+        "titolo": "Da quale zona viene il rumore?",
+        "testo": "Osserva a distanza: ventola dietro griglia, base macchina, tubi, o interno split. Non aprire pannelli.",
+        "img": "img/08-ventola.jpg",
+        "alt": "Ventola dietro la griglia: osserva a distanza, senza aprire",
+        "crop": "tall"
+      },
+      {
+        "n": 2,
+        "occhiello": "Momento",
+        "titolo": "È breve o persiste anche a regime?",
+        "testo": "Solo all'avvio? In sbrinamento? Continuo a regime? Nuovo o in aumento? Il momento restringe le cause.",
+        "img": "img/08-appoggio.jpg",
+        "alt": "Appoggio dell'unità esterna: osserva solo gioco o vibrazioni già visibili",
+        "crop": "tall"
+      },
+      {
+        "n": 3,
+        "occhiello": "Indizi",
+        "titolo": "Ci sono anche resa ridotta, spie o vibrazioni forti?",
+        "testo": "Annota spie lampeggianti, codici, calo raffreddamento/riscaldamento, vibrazioni trasmesse a muro/tubi.",
+        "img": "img/08-spia.jpg",
+        "alt": "Una spia o un codice vanno annotati insieme al rumore",
+        "crop": "tall"
+      }
+    ]
+  },
+  "tabella": {
+    "titolo": "C · Se osservi → verifica successiva",
+    "intestazioni": ["Se osservi", "Verifica successiva"],
+    "righe": [
+      ["Rumore solo all'avvio (pochi secondi)", "Può essere avviamento compressore o assestamento: se sparisce a regime, spesso normale."],
+      ["Colpo periodico o fruscio dalla griglia", "Verifica pale ventola: sporco, corpo estraneo, cuscinetto. Non avvicinare mani alla griglia."],
+      ["Ronzio/vibrazione continua a regime", "Controlla appoggi antivibranti, staffe, tubi su lamiera. Stringi se accessibile e sicuro."],
+      ["Rumore metallico o battito forte dal compressore", "Usura interna compressore: non aprire, registra e passa a procedura costruttore."],
+      ["Rumore + spia lampeggiante o calo resa", "Il rumore accompagna un'anomalia: registra codice/spia e condizioni, procedura modello."],
+      ["Vibrazioni trasmesse a muro o tubi", "Verifica staffe fissaggio, passaggio tubi in parete, antivibranti. Isola se accessibile."]
+    ]
+  },
+  "checklist": {
+    "titolo": "Da raccogliere prima di decidere",
+    "voci": [
+      "Provenienza precisa (ventola, base, tubi, interno).",
+      "Fase in cui compare (avvio, regime, sbrinamento, stop).",
+      "Tipo rumore (sibilo, colpo, ronzio, battito, vibrazione).",
+      "Eventuali spie, codici, calo resa o vibrazioni trasmesse.",
+      "Modello esatto per confronto con manuale servizio."
+    ]
+  },
+  "limite": {
+    "titolo": "Il limite della tavola",
+    "testo": "Il rumore non identifica da solo il componente: ventola, cuscinetto, compressore, antivibranti, tubi o solo installazione. Se il comportamento si ripete o peggiora, serve la procedura del modello.",
+    "nota": "Riferimento di struttura: mappa 08 approvata. Dati di modello: manuale del costruttore."
+  },
+  "avvertenza": "Non avvicinare mani alla griglia, non toccare la macchina mentre vibra e non ripetere una prova se senti sfregamento forte."
+}

@@ -1,0 +1,85 @@
+{
+  "numero": "11",
+  "area": "Raffreddamento",
+  "sezioneA": "A · Dove guardare, senza smontare",
+  "kicker": "Diagnosi 11 / Raffreddamento · Vicino al valore impostato",
+  "titolo": "Vicino alla temperatura impostata rallenta",
+  "sottotitolo": "Unità interna · dal sintomo alla prossima osservazione",
+  "intro": "L'aria era fresca e il flusso cala quando il locale si avvicina al valore impostato. Il caso è diverso da una macchina che non raffredda mai.",
+  "cosa": {
+    "testo": "Il flusso d'aria diminuisce man mano che la temperatura ambiente si avvicina a quella impostata. La tavola indica <b>dove guardare</b>, non quale pezzo sostituire.",
+    "nota": "Tavola generica: non è lo schema di un costruttore."
+  },
+  "indizio": {
+    "testo": "Il rallentamento può essere una regolazione normale, non un guasto. Confronta la sequenza con il manuale del modello.",
+    "nota": "L'indizio utile è la sequenza, non un singolo numero. Non forzare l'avvio per fare la prova."
+  },
+  "spaccato": {
+    "img": "img/11-spaccato.jpg",
+    "alt": "Area di osservazione: unità interna generica con termometro e bocchetta"
+  },
+  "componenti": [
+    { "lettera": "A", "nome": "Termometro ambiente", "descr": "Misura fuori dal getto d'aria.", "x": 0.2, "y": 0.25, "lato": "sx" },
+    { "lettera": "B", "nome": "Bocchetta inferiore", "descr": "Punto d'osservazione del flusso.", "x": 0.5, "y": 0.85, "lato": "sx" },
+    { "lettera": "C", "nome": "Indicatore velocità", "descr": "Sul telecomando, simboli da confrontare.", "x": 0.8, "y": 0.3, "lato": "dx" },
+    { "lettera": "D", "nome": "Unità esterna", "descr": "Per contesto: se è ferma o in funzione.", "x": 0.75, "y": 0.6, "lato": "dx" }
+  ],
+  "confronto": null,
+  "verifiche": {
+    "titolo": "B · Tre verifiche, una alla volta",
+    "voci": [
+      {
+        "n": 1,
+        "occhiello": "Temperatura",
+        "titolo": "Il rallentamento coincide con la temperatura richiesta?",
+        "testo": "Abbina temperatura ambiente, impostazione e ora del rallentamento. Non confrontare una posizione investita direttamente dall'aria con l'intero locale.",
+        "img": "img/11-v1.jpg",
+        "alt": "Termometro d'ambiente in una posizione rappresentativa, fuori dal getto",
+        "crop": "tall"
+      },
+      {
+        "n": 2,
+        "occhiello": "Ripresa",
+        "titolo": "Il flusso aumenta quando il locale si scalda di nuovo?",
+        "testo": "Usa una variazione già avvenuta durante l'uso normale. Non forzare l'avvio per fare la prova.",
+        "img": "img/11-v2.jpg",
+        "alt": "Bocchetta inferiore: osserva se il flusso torna senza inserire oggetti nella griglia"
+      },
+      {
+        "n": 3,
+        "occhiello": "Modo",
+        "titolo": "La modalità o la velocità spiegano il flusso ridotto?",
+        "testo": "Registra modo effettivo, velocità impostata e eventuali funzioni automatiche. Annota eventuali spie.",
+        "img": "img/11-v3.jpg",
+        "alt": "Indicatore della velocità sul telecomando: confronta i simboli con il manuale del tuo modello"
+      }
+    ]
+  },
+  "tabella": {
+    "titolo": "C · Se osservi → verifica successiva",
+    "intestazioni": ["Se osservi", "Verifica successiva"],
+    "righe": [
+      ["Succede quando si avvicina al valore impostato", "Osserva se il flusso torna. Passa a osservare cosa accade quando il locale richiede di nuovo raffreddamento."],
+      ["Il locale è lontano dal valore scelto", "Non attribuirlo al raggiungimento del valore. Prima confronta modalità e velocità effettive."],
+      ["Sì, torna aria fresca", "Confronta la modulazione prevista. La sequenza è compatibile con il controllo della temperatura sui modelli che la prevedono."],
+      ["Non torna pur con una nuova richiesta", "Controlla la modalità impostata. Distingui la modalità effettiva da quella che ti aspettavi."],
+      ["Il comportamento corrisponde al modo selezionato", "Registra una regolazione compatibile. Verifica se il comfort torna nell'uso normale; non ordinare ricambi da questa osservazione."],
+      ["Regolazione coerente, ma il locale non recupera", "Passa a «Non raffredda». Raccogli in modo confrontabile flusso, ripresa e mandata prima di una diagnosi di guasto."]
+    ]
+  },
+  "checklist": {
+    "titolo": "Da raccogliere prima di decidere",
+    "voci": [
+      "Temperatura ambiente misurata fuori dal getto e temperatura impostata.",
+      "Ora del rallentamento e modalità effettiva selezionata.",
+      "Se il flusso torna quando il locale richiede di nuovo raffreddamento.",
+      "Modello esatto per confrontare la modulazione prevista dal manuale."
+    ]
+  },
+  "limite": {
+    "titolo": "Il limite della tavola",
+    "testo": "Un cambiamento di velocità non dimostra da solo che il ventilatore o il circuito frigorifero abbiano un guasto. La modulazione è prevista su molti modelli.",
+    "nota": "Riferimento di struttura: mappa 11 approvata. Dati di modello: manuale del costruttore."
+  },
+  "avvertenza": "Un cambiamento di velocità non dimostra da solo che il ventilatore o il circuito frigorifero abbiano un guasto. Non ordinare ricambi da questa sola osservazione."
+}

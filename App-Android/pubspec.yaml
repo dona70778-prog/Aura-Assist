@@ -22,3 +22,5 @@ flutter:
     - assets/catalogo-15.html
     - assets/catalogo-15-en.html
     - assets/mappe-stile/
+    - assets/mappe-stile/img/
+    - assets/mappe-stile/fonts/

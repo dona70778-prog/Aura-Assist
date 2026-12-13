@@ -1,0 +1,85 @@
+{
+  "numero": "13",
+  "area": "Comandi",
+  "sezioneA": "A · Dove guardare, senza smontare",
+  "kicker": "Diagnosi 13 / Comandi · Direzione alette",
+  "titolo": "Le alette non seguono il comando",
+  "sottotitolo": "Direzione flusso e riscontro · dal sintomo alla prossima osservazione",
+  "intro": "Il flusso c'è, ma la direzione o l'oscillazione non corrisponde al comando. La tavola indica <b>dove guardare</b>, non quale pezzo sostituire.",
+  "cosa": {
+    "testo": "Le alette della mandata non si muovono come comandato (posizione fissa o oscillazione). La tavola indica <b>dove guardare</b>, non quale pezzo sostituire.",
+    "nota": "Tavola generica: non è lo schema di un costruttore."
+  },
+  "indizio": {
+    "testo": "Controlli e assi di movimento non sono equivalenti. Su alcune unità una logica automatica può limitare la posizione senza che il meccanismo sia guasto.",
+    "nota": "Identifica se ti aspetti una posizione fissa, un'oscillazione alto/basso o una laterale, se prevista."
+  },
+  "spaccato": {
+    "img": "img/13-spaccato.jpg",
+    "alt": "Area di osservazione: alette orizzontali, comandi e deflettori generici"
+  },
+  "componenti": [
+    { "lettera": "A", "nome": "Aletta orizzontale", "descr": "Regola alto/basso, movimento principale.", "x": 0.3, "y": 0.35, "lato": "sx" },
+    { "lettera": "B", "nome": "Comando direzione", "descr": "Simboli posizione fissa / oscillazione.", "x": 0.75, "y": 0.25, "lato": "dx" },
+    { "lettera": "C", "nome": "Deflettori laterali", "descr": "Movimento laterale se previsto dal modello.", "x": 0.6, "y": 0.55, "lato": "dx" },
+    { "lettera": "D", "nome": "Modalità attiva", "descr": "Riscaldamento, pausa, silent limitano la corsa.", "x": 0.25, "y": 0.7, "lato": "sx" }
+  ],
+  "confronto": null,
+  "verifiche": {
+    "titolo": "B · Tre verifiche, una alla volta",
+    "voci": [
+      {
+        "n": 1,
+        "occhiello": "Funzione",
+        "titolo": "Che cosa non segue: posizione fissa o oscillazione?",
+        "testo": "Identifica se ti aspetti una posizione fissa, un'oscillazione alto/basso o una laterale, se prevista.",
+        "img": "img/13-v1.jpg",
+        "alt": "La grande aletta orizzontale regola l'alto e il basso; il movimento laterale dipende dal modello",
+        "crop": "tall"
+      },
+      {
+        "n": 2,
+        "occhiello": "Modalità",
+        "titolo": "L'aletta resta nella posizione che il modo prevede?",
+        "testo": "Confronta modo, velocità e direzione con il campo ammesso dal manuale. Annota se accade durante riscaldamento o una pausa prevista.",
+        "img": "img/13-v2.jpg",
+        "alt": "La velocità del flusso e il modo possono cambiare la corsa ammessa"
+      },
+      {
+        "n": 3,
+        "occhiello": "Riscontro",
+        "titolo": "L'aletta è disallineata, ferma o fa attrito?",
+        "testo": "Non replicare rumori o impuntamenti intenzionalmente. Annota se risponde ad altri comandi ordinari.",
+        "img": "img/13-v3.jpg",
+        "alt": "Osserva da fuori la posizione del deflettore e se un lato appare disallineato"
+      }
+    ]
+  },
+  "tabella": {
+    "titolo": "C · Se osservi → verifica successiva",
+    "intestazioni": ["Se osservi", "Verifica successiva"],
+    "righe": [
+      ["La funzione scelta non è prevista sul modello", "Nessun movimento da aspettarsi. Usa solo gli assi e le funzioni che il manuale indica come disponibili."],
+      ["È una funzione prevista", "Confronta la modalità effettiva. Controlla se la posizione cambia in un modo specifico."],
+      ["La posizione è coerente con la limitazione documentata", "Movimento limitato dalla regolazione. Conserva la nota sul contesto. Non forzare la corsa."],
+      ["Non coincide con la corsa prevista", "Osserva se è ferma o interferisce. Raccogli ciò che noti all'esterno, senza aprire."],
+      ["Urta, raschia o appare storta", "Interrompi la prova. Documenta posizione e fase; non tentare di riallinearla a mano."],
+      ["Resta ferma senza interferenze visibili", "Confronta il caso con la procedura del modello. Segna comando, modalità e comportamento; non dedurre il ricambio dalla sola posizione."]
+    ]
+  },
+  "checklist": {
+    "titolo": "Da raccogliere prima di decidere",
+    "voci": [
+      "Funzione selezionata (posizione fissa, oscillazione alto/basso, laterale).",
+      "Modalità effettiva e velocità al momento dell'osservazione.",
+      "Se la posizione corrisponde a una limitazione documentata nel manuale.",
+      "Foto/video della posizione dell'aletta da fuori, senza aprire."
+    ]
+  },
+  "limite": {
+    "titolo": "Il limite della tavola",
+    "testo": "Il solo mancato movimento non identifica motore, collegamento o comando. Una logica automatica può limitare la corsa senza guasto meccanico.",
+    "nota": "Riferimento di struttura: mappa 13 approvata. Dati di modello: manuale del costruttore."
+  },
+  "avvertenza": "Non muovere a mano le alette e non introdurre nulla nella mandata. Non forzare la corsa."
+}

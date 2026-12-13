@@ -1,0 +1,91 @@
+{
+  "numero": "02",
+  "area": "Raffreddamento",
+  "kicker": "Diagnosi 02 / Raffreddamento · Split interno",
+  "titolo": "Funziona, ma non raffredda",
+  "sottotitolo": "Unità interna inverter · dal sintomo alla prossima osservazione",
+  "intro": "Tre controlli prima di attribuire il sintomo al circuito frigorifero.",
+  "cosa": {
+    "testo": "Il split è acceso e la ventola gira, ma l'aria che esce non raffredda l'ambiente. La tavola indica <b>dove guardare</b>, non quale pezzo sostituire.",
+    "nota": "Tavola generica: non è lo schema di un costruttore."
+  },
+  "indizio": {
+    "testo": "Misura l'aria, non la superficie della griglia.",
+    "nota": "Annota modalità, velocità ventola e condizioni della prova prima di confrontare due letture."
+  },
+  "spaccato": {
+    "img": "img/02-spaccato.jpg",
+    "alt": "Spaccato realistico dell'unità interna: griglia di ripresa, batteria, ventola e bocchetta di mandata"
+  },
+  "componenti": [
+    { "lettera": "A", "nome": "Ripresa", "descr": "Aria in ingresso.", "x": 0.2, "y": 0.14, "lato": "sx" },
+    { "lettera": "B", "nome": "Batteria", "descr": "Scambia calore.", "x": 0.56, "y": 0.28, "lato": "dx" },
+    { "lettera": "C", "nome": "Mandata", "descr": "Aria in uscita.", "x": 0.34, "y": 0.72, "lato": "sx" },
+    { "lettera": "D", "nome": "Ventola", "descr": "Muove l'aria.", "x": 0.52, "y": 0.49, "lato": "dx" }
+  ],
+  "confronto": {
+    "titolo": "A1 · Lato aria libero vs lato aria limitato",
+    "tipo": "aria",
+    "sinistra": { "titolo": "Flusso regolare", "testo": "L'aria entra ed esce senza ostacoli: la mandata si può confrontare con la ripresa della stessa prova." },
+    "destra": { "titolo": "Flusso limitato", "testo": "Filtri o ostacoli riducono il passaggio: il salto termico non è ancora una prova sul circuito." },
+    "nota": "prima il lato aria, poi le due temperature della stessa prova. Disegno concettuale, non in scala.",
+    "fonte": "Daikin CTXM-A/FTXM-A §9 · flusso e resa insufficiente; Mitsubishi Electric OBH962A p. 57"
+  },
+  "verifiche": {
+    "titolo": "B · Tre verifiche, una alla volta",
+    "voci": [
+      {
+        "n": 1,
+        "occhiello": "Flusso",
+        "titolo": "Il flusso d'aria è quello abituale?",
+        "testo": "Confrontalo alla stessa velocità ventola. Controlla se una presa o una mandata sono ostruite e consulta il manuale per i filtri.",
+        "img": "img/02-flusso.jpg",
+        "alt": "Unità interna: osserva il flusso all'uscita inferiore",
+        "crop": "tall"
+      },
+      {
+        "n": 2,
+        "occhiello": "Ripresa",
+        "titolo": "Registra la temperatura in ripresa",
+        "testo": "Misura l'aria che entra nello split, nel punto e a regime come previsto dal modello. Non misurare la superficie della griglia.",
+        "img": "img/02-ripresa.jpg",
+        "alt": "Griglia superiore di ripresa: qui entra l'aria",
+        "crop": "tall"
+      },
+      {
+        "n": 3,
+        "occhiello": "Mandata",
+        "titolo": "Registra la temperatura in mandata",
+        "testo": "Misura nel flusso d'aria in uscita indicato dal manuale. Completa qui le due letture della stessa prova.",
+        "display": "MANDATA"
+      }
+    ]
+  },
+  "tabella": {
+    "titolo": "C · Se osservi → verifica successiva",
+    "intestazioni": ["Se osservi", "Verifica successiva"],
+    "righe": [
+      ["Flusso debole", "Verifica passaggi dell'aria e filtri secondo il manuale. Ripeti la misura nelle stesse condizioni."],
+      ["Flusso regolare, nessun ostacolo visibile", "Passa alla temperatura in ripresa: mantieni impostazioni e condizioni annotate."],
+      ["Condizioni della prova non stabili", "Segna la misura come non confrontabile. Ripeti la prova solo se il costruttore lo prevede."],
+      ["ΔT sotto il riferimento del modello", "Controlla se l'unità esterna stava lavorando e se c'erano segnalazioni. Poi segui la procedura del modello."],
+      ["Mandata fresca, locale caldo", "Verifica distribuzione dell'aria e andamento della temperatura nel locale."],
+      ["Nessun riferimento per questo modello", "Tratta il dato come osservazione: non assegnare un esito al solo valore."]
+    ]
+  },
+  "checklist": {
+    "titolo": "Da raccogliere prima di decidere",
+    "voci": [
+      "Modalità impostata, temperatura richiesta e velocità ventola.",
+      "Stato dei filtri e visibilità di prese e mandate.",
+      "Ripresa e mandata lette nella stessa prova.",
+      "Modello esatto, per il riferimento di salto termico del costruttore."
+    ]
+  },
+  "limite": {
+    "titolo": "Il limite della tavola",
+    "testo": "Un salto termico basso non dimostra da solo una carica insufficiente: registra modello, modalità, velocità ventola e condizioni della prova.",
+    "nota": "Esempio: ripresa 27,5 °C − mandata 25 °C = 2,5 °C. È un dato, non una diagnosi e non una soglia valida per tutti i modelli."
+  },
+  "avvertenza": "Prima di intervenire sul circuito: non aprire i pannelli e non forzare riavvii. Se l'unità esterna non parte, registra codice o spia e passa alla procedura del modello."
+}

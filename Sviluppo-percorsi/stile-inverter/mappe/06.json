@@ -1,0 +1,94 @@
+{
+  "numero": "06",
+  "area": "Riscaldamento",
+  "sezioneA": "A · Dove guardare, senza smontare",
+  "kicker": "Diagnosi 06 / Riscaldamento",
+  "titolo": "Si forma ghiaccio sull'unità esterna",
+  "sottotitolo": "Unità esterna inverter · dal sintomo alla prossima osservazione",
+  "intro": "Guarda se la brina sulla batteria arretra dopo un ciclo, oppure resta o si accumula.",
+  "cosa": {
+    "testo": "Sulla batteria dell'unità esterna compare ghiaccio o brina durante il riscaldamento. La tavola indica <b>dove guardare</b>, non quale pezzo sostituire.",
+    "nota": "Tavola generica: non è lo schema di un costruttore."
+  },
+  "indizio": {
+    "testo": "La brina è il dato da leggere, non ancora il guasto: una patina è normale, il ghiaccio persistente no.",
+    "nota": "Annota aspetto, durata, cosa succede dopo il ciclo e dove finisce l'acqua alla base."
+  },
+  "spaccato": {
+    "img": "img/06-spaccato.jpg",
+    "alt": "Spaccato realistico dell'unità esterna con batteria, ventola e base di scarico condensa"
+  },
+  "componenti": [
+    { "lettera": "A", "nome": "Batteria (evaporatore)", "descr": "Dove si forma brina/ghiaccio in riscaldamento.", "x": 0.8, "y": 0.4, "lato": "dx" },
+    { "lettera": "B", "nome": "Ventola", "descr": "Si ferma durante lo sbrinamento.", "x": 0.3, "y": 0.45, "lato": "sx" },
+    { "lettera": "C", "nome": "Base scarico", "descr": "Dove finisce l'acqua di sbrinamento.", "x": 0.5, "y": 0.9, "lato": "sx" },
+    { "lettera": "D", "nome": "Sensore temperatura", "descr": "Comanda l'avvio sbrinamento.", "x": 0.7, "y": 0.25, "lato": "dx" }
+  ],
+  "confronto": {
+    "titolo": "A1 · Brina: patina normale vs ghiaccio problematico",
+    "tipo": "aria",
+    "sinistra": { "titolo": "Patina normale", "testo": "Sottile strato uniforme sui lamierini che arretra a ogni ciclo di sbrinamento." },
+    "destra": { "titolo": "Ghiaccio persistente", "testo": "Strato spesso, a blocchi o che non arretra: impedisce lo scambio termico e danneggia la ventola." },
+    "nota": "aspetto e soglie variano per modello; confronta con manuale d'installazione. Disegno concettuale, non in scala.",
+    "fonte": "Mitsubishi Electric MSZ-AP · formazione di brina e sbrinamento"
+  },
+  "verifiche": {
+    "titolo": "B · Tre verifiche, una alla volta",
+    "voci": [
+      {
+        "n": 1,
+        "occhiello": "Aspetto",
+        "titolo": "Dove e come si presenta il ghiaccio?",
+        "testo": "Distinguere patina sottile uniforme da blocchi spessi, ghiaccio su un solo lato o che avvolge i tubi.",
+        "img": "img/06-aspetto.jpg",
+        "alt": "Una patina sui lamierini non ha lo stesso significato di ghiaccio persistente",
+        "crop": "tall"
+      },
+      {
+        "n": 2,
+        "occhiello": "Dopo il ciclo",
+        "titolo": "La brina arretra e il riscaldamento riprende?",
+        "testo": "Osserva se lo sbrinamento produce vapore e se la brina si riduce. Conta che il flusso caldo torni.",
+        "img": "img/06-dopo-ciclo.jpg",
+        "alt": "Lo sbrinamento può produrre vapore; conta soprattutto se la brina si riduce",
+        "crop": "tall"
+      },
+      {
+        "n": 3,
+        "occhiello": "Base",
+        "titolo": "Dove finisce l'acqua alla base?",
+        "testo": "L'acqua di sbrinamento deve allontanarsi senza ricongelare vicino alla macchina. Verifica scarico libero.",
+        "img": "img/06-base.jpg",
+        "alt": "Bordo inferiore: osserva se l'acqua può allontanarsi senza ricongelare vicino alla macchina",
+        "crop": "tall"
+      }
+    ]
+  },
+  "tabella": {
+    "titolo": "C · Se osservi → verifica successiva",
+    "intestazioni": ["Se osservi", "Verifica successiva"],
+    "righe": [
+      ["Patina sottile che arretra a ogni ciclo", "Normale: lo sbrinamento funziona. Nessun intervento se i tempi sono quelli del modello."],
+      ["Ghiaccio spesso che non arretra dopo il ciclo", "Lo sbrinamento non completa: verifica sensore, valvola 4 vie, carica, scheda (procedura modello)."],
+      ["Ghiaccio solo su un lato o sui tubi", "Possibile perdita carica o blocco parziale: serve misura pressioni e procedura costruttore."],
+      ["Acqua che ricongela alla base o scarico bloccato", "Libera lo scarico base; se l'acqua ricongela sotto la macchina, controlla pendenza e riscaldamento base."],
+      ["Ventola esterna che sfrega sul ghiaccio", "Interrompi subito: le pale si danneggiano. Non raschiare, non versare acqua calda."]
+    ]
+  },
+  "checklist": {
+    "titolo": "Da raccogliere prima di decidere",
+    "voci": [
+      "Aspetto esatto del ghiaccio (patina, blocchi, un lato, tubi).",
+      "Durata accumulo e se arretra dopo il ciclo di sbrinamento.",
+      "Se il flusso caldo riprende e dopo quanto.",
+      "Dove finisce l'acqua alla base e se scarico è libero.",
+      "Modello esatto per confrontare con manuale d'installazione."
+    ]
+  },
+  "limite": {
+    "titolo": "Il limite della tavola",
+    "testo": "Il ghiaccio non identifica da solo la causa: sensore, valvola, carica, scheda, scarico base o solo condizioni estreme. Se il comportamento si ripete, serve la procedura del modello.",
+    "nota": "Riferimento di struttura: mappa 06 approvata. Dati di modello: manuale del costruttore."
+  },
+  "avvertenza": "Non raschiare il ghiaccio, non versare acqua calda e non avvicinarti al ventilatore."
+}

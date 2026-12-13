@@ -1,0 +1,93 @@
+{
+  "numero": "05",
+  "area": "Riscaldamento",
+  "sezioneA": "A · Dove guardare, senza smontare",
+  "kicker": "Diagnosi 05 / Riscaldamento",
+  "titolo": "In riscaldamento smette di soffiare",
+  "sottotitolo": "Unità esterna inverter · dal sintomo alla prossima osservazione",
+  "intro": "Il flusso si interrompe durante il funzionamento, non al primo avvio. Conta se in seguito torna aria calda.",
+  "cosa": {
+    "testo": "Durante il riscaldamento il flusso d'aria si ferma per un po', poi riprende. La tavola indica <b>dove guardare</b>, non quale pezzo sostituire.",
+    "nota": "Tavola generica: non è lo schema di un costruttore."
+  },
+  "indizio": {
+    "testo": "La pausa del flusso è il dato da leggere, non ancora il guasto: spesso è sbrinamento normale.",
+    "nota": "Annota quando manca il flusso, cosa fa l'unità esterna e se l'aria calda torna da sola."
+  },
+  "spaccato": {
+    "img": "img/05-spaccato.jpg",
+    "alt": "Spaccato realistico dell'unità esterna con batteria, ventola e compressore in modalità riscaldamento"
+  },
+  "componenti": [
+    { "lettera": "A", "nome": "Batteria esterna", "descr": "Assorbe calore (evaporatore in riscaldamento).", "x": 0.85, "y": 0.45, "lato": "dx" },
+    { "lettera": "B", "nome": "Ventola esterna", "descr": "Fa circolare aria sulla batteria.", "x": 0.35, "y": 0.4, "lato": "sx" },
+    { "lettera": "C", "nome": "Compressore", "descr": "Fa circolare il refrigerante.", "x": 0.6, "y": 0.75, "lato": "sx" },
+    { "lettera": "D", "nome": "Valvola 4 vie", "descr": "Inverte il ciclo per riscaldare.", "x": 0.65, "y": 0.3, "lato": "dx" }
+  ],
+  "confronto": {
+    "titolo": "A1 · Sbrinamento: normale vs anomalo",
+    "tipo": "aria",
+    "sinistra": { "titolo": "Sbrinamento normale", "testo": "La ventola esterna si ferma, esce vapore, la brina arretra e poi il flusso caldo riprende." },
+    "destra": { "titolo": "Sbrinamento anomalo", "testo": "La brina non arretra, la pausa supera i tempi del modello, o il flusso non torna caldo." },
+    "nota": "durate e segnali variano per modello; confronta con manuale d'installazione. Disegno concettuale, non in scala.",
+    "fonte": "Mitsubishi Electric MSZ-AP · pausa in riscaldamento e sbrinamento"
+  },
+  "verifiche": {
+    "titolo": "B · Tre verifiche, una alla volta",
+    "voci": [
+      {
+        "n": 1,
+        "occhiello": "Momento",
+        "titolo": "Quando è venuto meno il flusso?",
+        "testo": "Annota se era all'avvio, a regime, o dopo un tempo lungo. Lo sbrinamento non avviene nei primi minuti.",
+        "img": "img/05-spia.jpg",
+        "alt": "Primo piano spia unità interna: osserva lo stato senza cambiare modalità",
+        "crop": "tall"
+      },
+      {
+        "n": 2,
+        "occhiello": "Sbrinamento",
+        "titolo": "Che cosa succede all'esterno durante la pausa?",
+        "testo": "Osserva vapore, brina che arretra, ventola ferma. Confronta con i tempi previsti per il modello.",
+        "img": "img/05-sbrinamento.jpg",
+        "alt": "Esempio indicativo di vapore che si disperde attorno all'unità esterna",
+        "crop": "tall"
+      },
+      {
+        "n": 3,
+        "occhiello": "Ripresa",
+        "titolo": "Il flusso caldo riprende da solo?",
+        "testo": "Controlla alla bocchetta se torna aria calda, senza inserire oggetti. La ripresa conferma sbrinamento completato.",
+        "img": "img/05-bocchetta.jpg",
+        "alt": "Bocchetta: qui puoi osservare se torna il flusso, senza inserire oggetti",
+        "crop": "tall"
+      }
+    ]
+  },
+  "tabella": {
+    "titolo": "C · Se osservi → verifica successiva",
+    "intestazioni": ["Se osservi", "Verifica successiva"],
+    "righe": [
+      ["Pausa nei primi minuti di funzionamento", "Non è sbrinamento: verifica modalità, temperatura impostata e eventuale codice."],
+      ["Ventola esterna ferma, vapore visibile, brina che arretra", "Attendi il completamento: è sbrinamento normale. Non riavviare per interromperlo."],
+      ["Pausa oltre i tempi del modello o brina che non arretra", "Registra durata e aspetto. Serve procedura costruttore: sensori, valvola, carica o scheda."],
+      ["Flusso riprende ma non è caldo", "Il ciclo non ha ripreso correttamente. Confronta con procedura del modello."],
+      ["Nessuna pausa, flusso debole costante", "Non è sbrinamento: verifica filtri, velocità ventola, modalità e delta temperatura."]
+    ]
+  },
+  "checklist": {
+    "titolo": "Da raccogliere prima di decidere",
+    "voci": [
+      "Momento esatto in cui manca il flusso (orario, da avvio).",
+      "Durata della pausa e cosa fa l'unità esterna (vapore, brina, ventola).",
+      "Se il flusso caldo torna da solo e dopo quanto.",
+      "Modello esatto per confrontare tempi sbrinamento sul manuale."
+    ]
+  },
+  "limite": {
+    "titolo": "Il limite della tavola",
+    "testo": "Una pausa non è da sola un guasto: può essere sbrinamento normale, protezione, o anomalia. Se il comportamento si ripete fuori dai tempi del modello, serve la procedura del costruttore.",
+    "nota": "Riferimento di struttura: mappa 05 approvata. Dati di modello: manuale del costruttore."
+  },
+  "avvertenza": "Una pausa non è da sola un guasto. Non riavviare per interrompere lo sbrinamento."
+}

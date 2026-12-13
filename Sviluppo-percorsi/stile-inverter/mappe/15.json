@@ -1,0 +1,85 @@
+{
+  "numero": "15",
+  "area": "Comandi",
+  "sezioneA": "A · Dove guardare, senza smontare",
+  "kicker": "Diagnosi 15 / Comandi · Riavvio automatico",
+  "titolo": "Riparte senza toccare il telecomando",
+  "sottotitolo": "Timer, rete e indizi · dal sintomo alla prossima osservazione",
+  "intro": "Confronta l'ora di avvio con programmi già impostati e con un eventuale ritorno della rete. La tavola indica <b>dove guardare</b>, non quale pezzo sostituire.",
+  "cosa": {
+    "testo": "L'unità interna si avvia da sola senza intervento sul telecomando. La tavola indica <b>dove guardare</b>, non quale pezzo sostituire.",
+    "nota": "Tavola generica: non è lo schema di un costruttore. Un timer settimanale può non essere evidente sulla schermata principale."
+  },
+  "indizio": {
+    "testo": "Un ritorno della rete è un'ipotesi, non una conferma senza un riscontro. Un LED acceso non prova che il compressore sia partito.",
+    "nota": "Usa un riscontro disponibile, come un orologio che si è azzerato o una segnalazione registrata. Confronta la funzione di riavvio nel manuale."
+  },
+  "spaccato": {
+    "img": "img/15-spaccato.jpg",
+    "alt": "Area di osservazione: timer generico, stato split dopo evento e spia"
+  },
+  "componenti": [
+    { "lettera": "A", "nome": "Timer comando", "descr": "Icona e programmi di accensione.", "x": 0.3, "y": 0.35, "lato": "sx" },
+    { "lettera": "B", "nome": "Stato split", "descr": "Dopo evento: spia, flusso, modalità.", "x": 0.7, "y": 0.55, "lato": "dx" },
+    { "lettera": "C", "nome": "Orologio/rete", "descr": "Segnali di ritorno rete (orologio azzerato).", "x": 0.75, "y": 0.2, "lato": "dx" },
+    { "lettera": "D", "nome": "Altro comando", "descr": "App o secondo telecomando già configurato.", "x": 0.25, "y": 0.7, "lato": "sx" }
+  ],
+  "confronto": null,
+  "verifiche": {
+    "titolo": "B · Tre verifiche, una alla volta",
+    "voci": [
+      {
+        "n": 1,
+        "occhiello": "Ora",
+        "titolo": "L'avvio coincide con un programma attivo?",
+        "testo": "Confronta ora, giorno, orologio e timer di accensione del comando. Se un'app è già collegata, controlla eventuali programmi attivi senza cambiare impostazioni.",
+        "img": "img/15-v1.jpg",
+        "alt": "Icona di un timer generico: la presenza, da sola, non dimostra quale programma abbia avviato il ciclo",
+        "crop": "tall"
+      },
+      {
+        "n": 2,
+        "occhiello": "Rete",
+        "titolo": "C'è stata un'interruzione nota prima del riavvio?",
+        "testo": "Usa un riscontro disponibile, come un orologio che si è azzerato o una segnalazione registrata. Confronta la funzione di riavvio nel manuale.",
+        "img": "img/15-v2.jpg",
+        "alt": "Osserva lo stato dello split dopo un evento già avvenuto; non fare prove con gli interruttori"
+      },
+      {
+        "n": 3,
+        "occhiello": "Indizi",
+        "titolo": "È davvero partito un ciclo e c'è qualche altro comando già attivo?",
+        "testo": "Abbina spia, flusso e modalità alle automazioni o ai comandi già configurati; non modificare account o abbinamenti.",
+        "img": "img/15-v3.jpg",
+        "alt": "La spia consente di distinguere una macchina realmente ripartita dal solo display acceso"
+      }
+    ]
+  },
+  "tabella": {
+    "titolo": "C · Se osservi → verifica successiva",
+    "intestazioni": ["Se osservi", "Verifica successiva"],
+    "righe": [
+      ["Trovo un programma compatibile con l'orario", "Spiegazione compatibile con la programmazione. Verifica ora e giorno previsti prima di interpretare l'avvio come anomalia."],
+      ["Non trovo un programma corrispondente", "Controlla l'eventuale ritorno della rete. Usa riscontri già disponibili; non provocare interruzioni."],
+      ["Sì, e il modello prevede la ripartenza in quelle condizioni", "Sequenza compatibile con il riavvio automatico. Annota stato e modalità prima dell'interruzione se erano noti."],
+      ["Nessuna interruzione nota o non spiega il comportamento", "Passa ai riscontri del comando. Annota ora, modo e dispositivi che avevano accesso al comando."],
+      ["C'è un altro comando già configurato compatibile con l'orario", "Verifica l'origine nel comando autorizzato. Controlla l'evento o il programma prima di modificare la configurazione."],
+      ["L'avvio resta senza spiegazione", "Documenta gli avvii non attribuiti. Registra orari, modalità e stato delle unità per il controllo del costruttore."]
+    ]
+  },
+  "checklist": {
+    "titolo": "Da raccogliere prima di decidere",
+    "voci": [
+      "Ora esatta dell'avvio e programmi timer attivi su comando/app.",
+      "Se c'è stata interruzione di rete (orologio azzerato, segnalazioni).",
+      "Stato della spia, flusso e modalità al momento dell'avvio.",
+      "Elenco di tutti i comandi/app che possono aver avviato l'unità."
+    ]
+  },
+  "limite": {
+    "titolo": "Il limite della tavola",
+    "testo": "Un LED acceso non prova che il compressore sia partito. Un timer settimanale può non essere evidente. Serve confrontare con il manuale del modello specifico.",
+    "nota": "Riferimento di struttura: mappa 15 approvata. Dati di modello: manuale del costruttore."
+  },
+  "avvertenza": "Non staccare e attaccare l'alimentazione per verificare il riavvio. Non modificare account o abbinamenti per fare prove."
+}

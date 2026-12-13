@@ -1,0 +1,93 @@
+{
+  "numero": "07",
+  "area": "Condensa",
+  "sezioneA": "A · Dove guardare, senza smontare",
+  "kicker": "Diagnosi 07 / Condensa",
+  "titolo": "Gocciola dall'unità esterna",
+  "sottotitolo": "Unità esterna inverter · dal sintomo alla prossima osservazione",
+  "intro": "L'acqua è all'esterno: distingui fondo della macchina, giunti freddi e punto di raccolta.",
+  "cosa": {
+    "testo": "Acqua gocciola dall'unità esterna durante il funzionamento. La tavola indica <b>dove guardare</b>, non quale pezzo sostituire.",
+    "nota": "Tavola generica: non è lo schema di un costruttore."
+  },
+  "indizio": {
+    "testo": "Il punto visibile della goccia può non essere l'origine: risali senza aprire i pannelli.",
+    "nota": "Se l'acqua è solo alla base dopo lo sbrinamento, può essere normale. Verifica modalità e deflusso."
+  },
+  "spaccato": {
+    "img": "img/07-spaccato.jpg",
+    "alt": "Spaccato realistico dell'unità esterna con batteria, tubi, compressore e base di scarico"
+  },
+  "componenti": [
+    { "lettera": "A", "nome": "Batteria", "descr": "Si bagna per condensa o sbrinamento.", "x": 0.8, "y": 0.35, "lato": "dx" },
+    { "lettera": "B", "nome": "Giunti tubi", "descr": "Punti freddi dove condensa l'umidità.", "x": 0.65, "y": 0.6, "lato": "dx" },
+    { "lettera": "C", "nome": "Base macchina", "descr": "Raccoglie acqua sbrinamento e condensa.", "x": 0.45, "y": 0.88, "lato": "sx" },
+    { "lettera": "D", "nome": "Scarico base", "descr": "Fori per far defluire l'acqua.", "x": 0.3, "y": 0.92, "lato": "sx" }
+  ],
+  "confronto": {
+    "titolo": "A1 · Acqua esterna: condensa giunti vs sbrinamento vs perdita",
+    "tipo": "scarico",
+    "sinistra": { "titolo": "Condensa su giunti freddi", "testo": "In riscaldamento i tubi freddi bagnano l'aria umida: gocce sui raccordi, non guasto se defluisce." },
+    "destra": { "titolo": "Perdita anomala o scarico bloccato", "testo": "Acqua dal fondo macchina continua, non solo in sbrinamento: verifica base, scarichi, isolanti." },
+    "nota": "percorso reale acqua e schema installazione modello. Disegno concettuale, non in scala.",
+    "fonte": "Mitsubishi Electric MSZ-AP · acqua dall'unità esterna"
+  },
+  "verifiche": {
+    "titolo": "B · Tre verifiche, una alla volta",
+    "voci": [
+      {
+        "n": 1,
+        "occhiello": "Origine",
+        "titolo": "Da dove arriva l'acqua?",
+        "testo": "Osserva: goccia sotto il fondo macchina, su un giunto tubi, o solo alla base dopo ciclo sbrinamento.",
+        "img": "img/07-origine.jpg",
+        "alt": "Una goccia sotto il fondo e una goccia su una giunzione sono osservazioni diverse",
+        "crop": "tall"
+      },
+      {
+        "n": 2,
+        "occhiello": "Modalità",
+        "titolo": "In quale momento compare?",
+        "testo": "Solo in riscaldamento (sbrinamento o condensa tubi freddi)? In raffreddamento? Entrambi? Annota il contesto.",
+        "img": "img/07-modalita.jpg",
+        "alt": "Vapore disperso in riscaldamento: possibile contesto di sbrinamento, non prova da solo",
+        "crop": "tall"
+      },
+      {
+        "n": 3,
+        "occhiello": "Deflusso",
+        "titolo": "L'acqua finisce dove dovrebbe?",
+        "testo": "Verifica che i fori base siano liberi e l'acqua si allontani senza ristagnare. Confronta con configurazione reale.",
+        "img": "img/07-deflusso.jpg",
+        "alt": "Terminale esterno generico: va confrontato con la configurazione reale",
+        "crop": "tall"
+      }
+    ]
+  },
+  "tabella": {
+    "titolo": "C · Se osservi → verifica successiva",
+    "intestazioni": ["Se osservi", "Verifica successiva"],
+    "righe": [
+      ["Gocce su giunti tubi solo in riscaldamento", "Condensa normale su tubi freddi: verifica che defluisca e non bagni componenti elettrici."],
+      ["Acqua continua dal fondo macchina in riscaldamento", "Può essere sbrinamento abbondante: verifica scarico base libero e pendenza unità."],
+      ["Acqua dal fondo anche in raffreddamento", "Non è sbrinamento: controlla isolanti tubi, batteria sporca, scarico base o perdita interna."],
+      ["Scarico base bloccato o acqua che ristagna", "Libera i fori base; se l'acqua non defluisce, verifica pendenza installazione e livellamento."],
+      ["Acqua che bagna parti elettriche o scheda", "Interrompi uso: rischio cortocircuito. Non aprire pannelli per seguire l'acqua."]
+    ]
+  },
+  "checklist": {
+    "titolo": "Da raccogliere prima di decidere",
+    "voci": [
+      "Punto esatto dove compare l'acqua (fondo, giunti, base).",
+      "Modalità in corso (riscaldamento, raffreddamento, sbrinamento) e orario.",
+      "Se l'acqua defluisce liberamente o ristagna alla base.",
+      "Modello esatto per confrontare configurazione scarico sul manuale."
+    ]
+  },
+  "limite": {
+    "titolo": "Il limite della tavola",
+    "testo": "Una goccia esterna non identifica da sola la causa: condensa giunti, sbrinamento, scarico bloccato, isolante mancante o perdita interna. Se il comportamento si ripete, serve la procedura del modello.",
+    "nota": "Riferimento di struttura: mappa 07 approvata. Dati di modello: manuale del costruttore."
+  },
+  "avvertenza": "Non confondere questo caso con una perdita interna. Non aprire i pannelli per seguire l'acqua."
+}

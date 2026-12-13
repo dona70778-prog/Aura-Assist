@@ -1,0 +1,87 @@
+{
+  "numero": "01",
+  "area": "Raffreddamento",
+  "kicker": "Diagnosi 01 / Raffreddamento · Arresto sotto carico",
+  "titolo": "Si ferma nelle ore più calde",
+  "sottotitolo": "Unità esterna inverter · dal sintomo alla prossima osservazione",
+  "intro": "Il locale è ancora caldo quando lo split si arresta. Parti dall'unità esterna: il sole è un indizio, non la diagnosi.",
+  "cosa": {
+    "testo": "L'apparecchio si arresta quando fuori fa più caldo, poi riparte da solo. La mappa indica <b>dove guardare</b>, non quale pezzo sostituire.",
+    "nota": "Tavola generica: non è lo schema di un costruttore."
+  },
+  "indizio": {
+    "testo": "L'arresto è il dato da leggere, non ancora il guasto: nessuna conclusione da una sola osservazione.",
+    "nota": "Annota orario, durata e condizione esterna prima di riavviare."
+  },
+  "spaccato": {
+    "img": "img/01-spaccato.jpg",
+    "alt": "Spaccato realistico dell'unità esterna con ventola, batteria, scheda e compressore"
+  },
+  "componenti": [
+    { "lettera": "A", "nome": "Ventilatore", "descr": "Fa circolare l'aria.", "x": 0.35, "y": 0.497, "lato": "sx" },
+    { "lettera": "B", "nome": "Batteria", "descr": "Cede calore all'esterno.", "x": 0.918, "y": 0.505, "lato": "dx" },
+    { "lettera": "C", "nome": "Scheda", "descr": "Comandi e protezioni.", "x": 0.667, "y": 0.29, "lato": "dx" },
+    { "lettera": "D", "nome": "Compressore", "descr": "Fa circolare il refrigerante.", "x": 0.613, "y": 0.775, "lato": "sx" }
+  ],
+  "confronto": {
+    "titolo": "A1 · Dove va a finire l'aria",
+    "tipo": "aria",
+    "sinistra": { "titolo": "Mandata libera", "testo": "L'aria espulsa si allontana senza ostacoli." },
+    "destra": { "titolo": "Mandata verso un ostacolo", "testo": "Una parte dell'aria può tornare alla ripresa." },
+    "nota": "spazi reali e schema d'installazione del modello. Disegno concettuale, non in scala.",
+    "fonte": "Daikin ARXF-F, guida installatore §6.1.1"
+  },
+  "verifiche": {
+    "titolo": "B · Tre verifiche, una alla volta",
+    "voci": [
+      {
+        "n": 1,
+        "occhiello": "Passaggio aria",
+        "titolo": "Spazi e ostacoli",
+        "testo": "Confronta gli ingombri reali con lo schema d'installazione.",
+        "img": "img/01-batteria.jpg",
+        "alt": "Primo piano della batteria laterale e dei tubi dell'unità esterna",
+        "crop": "tall"
+      },
+      {
+        "n": 2,
+        "occhiello": "Ventilatore",
+        "titolo": "Prima o dopo lo stop?",
+        "testo": "Annota quando il flusso cala, senza riprodurre il guasto.",
+        "img": "img/01-ventola.jpg",
+        "alt": "Primo piano della ventola dell'unità esterna"
+      },
+      {
+        "n": 3,
+        "occhiello": "Codice o spia",
+        "titolo": "Al momento dell'arresto",
+        "testo": "Registra sigla, orario e segnale prima di un riavvio.",
+        "display": "CODICE"
+      }
+    ]
+  },
+  "tabella": {
+    "titolo": "C · Se osservi → verifica successiva",
+    "intestazioni": ["Se osservi", "Verifica successiva"],
+    "righe": [
+      ["Ingresso o uscita ostruiti", "Documenta l'ostacolo. Ripristina gli spazi prescritti se puoi farlo in sicurezza."],
+      ["Il flusso cala prima dello stop", "Confronta la sequenza con la procedura del modello. Una ventola ferma dopo lo stop non prova un guasto."],
+      ["Resta un codice o una spia", "Usa il segnale esatto e il manuale del modello. Non ordinare un pezzo a partire dal solo allarme."]
+    ]
+  },
+  "checklist": {
+    "titolo": "Da raccogliere prima di decidere",
+    "voci": [
+      "Ora dell'arresto e temperatura esterna.",
+      "Durata del funzionamento prima dello stop.",
+      "Codice o spia, fotografati senza riavviare.",
+      "Spazi reali attorno all'unità esterna."
+    ]
+  },
+  "limite": {
+    "titolo": "Il limite della tavola",
+    "testo": "Un arresto di protezione non indica da solo quale componente sia in causa. Se il comportamento si ripete, serve la procedura del modello.",
+    "nota": "Riferimento di struttura: mappa 01 approvata. Dati di modello: manuale del costruttore."
+  },
+  "avvertenza": "Una protezione intervenuta non identifica il guasto. Non aprire i pannelli e non ripetere l'arresto per verificarlo."
+}

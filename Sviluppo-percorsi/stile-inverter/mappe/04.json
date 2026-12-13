@@ -1,0 +1,89 @@
+{
+  "numero": "04",
+  "area": "Comandi",
+  "sezioneA": "A · Dove guardare, senza smontare",
+  "kicker": "Diagnosi 04 / Avvio · Split inverter",
+  "titolo": "Si accende ma non parte",
+  "sottotitolo": "Unità interna inverter · dal sintomo alla prossima osservazione",
+  "intro": "Una spia o il display si accendono, ma il ciclo non parte. Prima distingui una richiesta assente, un'attesa prevista e una segnalazione di anomalia.",
+  "cosa": {
+    "testo": "Il display o una spia si accendono, ma lo split non avvia il ciclo. La tavola indica <b>dove guardare</b>, non quale pezzo sostituire.",
+    "nota": "Tavola generica: non è lo schema di un costruttore."
+  },
+  "indizio": {
+    "testo": "La spia accesa dice che c'è tensione, non che il ciclo sia partito: conta cosa succede dopo.",
+    "nota": "Annota simboli sul telecomando, tempo trascorso e quale spia lampeggia prima di riavviare."
+  },
+  "spaccato": {
+    "img": "img/04-spaccato.jpg",
+    "alt": "Spaccato realistico dell'unità interna con mantello chiuso: punti osservazione comando, unità esterna, spia"
+  },
+  "componenti": [
+    { "lettera": "A", "nome": "Ripresa", "descr": "Griglia superiore: da qui entra l'aria.", "x": 0.3, "y": 0.13, "lato": "sx" },
+    { "lettera": "B", "nome": "Mandata", "descr": "Bocchetta inferiore con deflettore.", "x": 0.3, "y": 0.7, "lato": "sx" },
+    { "lettera": "C", "nome": "Spia stato", "descr": "Segnala acceso, attesa o anomalia.", "x": 0.895, "y": 0.645, "lato": "dx" }
+  ],
+  "confronto": {
+    "titolo": "A1 · Richiesta assente vs attesa vs anomalia",
+    "tipo": "aria",
+    "sinistra": { "titolo": "Comando non chiede avvio", "testo": "Modalità errata, temperatura già raggiunta, timer attivo: il ciclo non è richiesto." },
+    "destra": { "titolo": "Attesa prevista o anomalia", "testo": "Minuti di protezione dopo spegnimento, o spia lampeggiante = segnalazione da leggere." },
+    "nota": "tempi di attesa e significato spie variano per modello; confronta con manuale. Disegno concettuale, non in scala.",
+    "fonte": "Mitsubishi Electric MSZ-AP · In caso di problemi, timer e riavvio; Daikin CTXM-R/FTXM-R · Ricerca guasti"
+  },
+  "verifiche": {
+    "titolo": "B · Tre verifiche, una alla volta",
+    "voci": [
+      {
+        "n": 1,
+        "occhiello": "Comando",
+        "titolo": "Il telecomando chiede davvero l'avvio?",
+        "testo": "Cerca simbolo fiocco/sole, temperatura sotto/sopra ambiente, niente timer: il display da solo non prova la ricezione.",
+        "img": "img/04-telecomando.jpg",
+        "alt": "Primo piano telecomando con simboli modalità e timer evidenziati",
+        "crop": "tall"
+      },
+      {
+        "n": 2,
+        "occhiello": "Attesa",
+        "titolo": "Quanto tempo è passato dallo spegnimento?",
+        "testo": "Osserva l'unità esterna a distanza: i minuti di protezione (2-5 tipici) variano per modello. Non usare un tempo universale.",
+        "img": "img/04-unita-esterna.jpg",
+        "alt": "Unità esterna con griglia integra vista a distanza",
+        "crop": "tall"
+      },
+      {
+        "n": 3,
+        "occhiello": "Spia",
+        "titolo": "Quale spia lampeggia e con che sequenza?",
+        "testo": "Annota posizione, colore, numero lampeggi e eventuale codice. La posizione della spia cambia per modello.",
+        "display": "SPIA"
+      }
+    ]
+  },
+  "tabella": {
+    "titolo": "C · Se osservi → verifica successiva",
+    "intestazioni": ["Se osservi", "Verifica successiva"],
+    "righe": [
+      ["Modalità, temperatura o timer non chiedono avvio", "Correggi l'impostazione. Il ciclo parte quando le condizioni sono soddisfatte."],
+      ["Sono passati meno dei minuti di protezione del modello", "Attendi il tempo previsto dal manuale. Non riavviare per accorciare l'attesa."],
+      ["Spia lampeggiante o codice presente", "Registra sequenza esatta, modello e condizioni. Non aprire pannelli: passa alla procedura di servizio."],
+      ["Nessuna attesa, nessuna spia, comando corretto ma ciclo non parte", "Confronta con un altro comando già abilitato. Se lo split non risponde, serve procedura costruttore."]
+    ]
+  },
+  "checklist": {
+    "titolo": "Da raccogliere prima di decidere",
+    "voci": [
+      "Simboli modalità e timer sul telecomando.",
+      "Tempo trascorso dall'ultimo spegnimento.",
+      "Quale spia lampeggia, colore, sequenza, eventuale codice.",
+      "Modello esatto per confrontare tempi e segnali sul manuale."
+    ]
+  },
+  "limite": {
+    "titolo": "Il limite della tavola",
+    "testo": "Una spia accesa e ventola esterna ferma non provano un guasto a scheda, ventola o compressore. Se il comportamento si ripete, serve la procedura del modello.",
+    "nota": "Riferimento di struttura: mappa 04 approvata. Dati di modello: manuale del costruttore."
+  },
+  "avvertenza": "Spia accesa e ventola esterna ferma non provano un guasto a scheda, ventola o compressore. Non aprire i pannelli e non insistere con i riavvii. Se scatta una protezione elettrica o c'è odore di bruciato, interrompi l'uso e non riprovare."
+}

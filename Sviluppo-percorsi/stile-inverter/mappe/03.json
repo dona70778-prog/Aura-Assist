@@ -1,0 +1,90 @@
+{
+  "numero": "03",
+  "area": "Condensa",
+  "kicker": "Diagnosi 03 / Condensa · Acqua sotto lo split",
+  "titolo": "Gocciola dallo split",
+  "sottotitolo": "Unità interna · dal sintomo alla prossima osservazione",
+  "intro": "L'acqua compare sotto lo split, lungo il tubo o solo allo scarico esterno. Risali il percorso senza aprire l'unità.",
+  "cosa": {
+    "testo": "L'acqua compare sotto lo split, lungo il tubo o solo allo scarico esterno. La tavola indica <b>dove guardare</b>, non quale pezzo sostituire.",
+    "nota": "Tavola generica: non è lo schema di un costruttore."
+  },
+  "indizio": {
+    "testo": "Il punto visibile della perdita può essere lontano dall'origine. Risali il percorso senza aprire lo split.",
+    "nota": "Se l'acqua è solo al terminale esterno, verifica pendenza e immersione."
+  },
+  "spaccato": {
+    "img": "img/03-spaccato.jpg",
+    "alt": "Spaccato realistico dell'unità interna con bacinella, batteria e tubo di scarico"
+  },
+  "componenti": [
+    { "lettera": "A", "nome": "Bacinella", "descr": "Raccoglie la condensa.", "x": 0.38, "y": 0.5, "lato": "sx" },
+    { "lettera": "B", "nome": "Tubo scarico", "descr": "Porta l'acqua all'esterno.", "x": 0.42, "y": 0.875, "lato": "sx" },
+    { "lettera": "C", "nome": "Pendenza", "descr": "Obbligatoria per gravità.", "x": 0.84, "y": 0.5625, "lato": "dx" },
+    { "lettera": "D", "nome": "Terminale", "descr": "Libero, non immerso.", "x": 0.82, "y": 0.9375, "lato": "dx" }
+  ],
+  "confronto": {
+    "titolo": "A1 · Scarico a gravità: corretto vs problematico",
+    "tipo": "scarico",
+    "sinistra": { "titolo": "Pendenza corretta, terminale libero", "testo": "Il tubo scende senza contropendenze; l'estremità resta libera e staccata dal suolo." },
+    "destra": { "titolo": "Contropendenza o terminale immerso", "testo": "Una risalita o l'immersione bloccano lo scarico e fanno traboccare la bacinella." },
+    "nota": "percorso reale del tubo e schema d'installazione del modello. Disegno concettuale, non in scala.",
+    "fonte": ""
+  },
+  "verifiche": {
+    "titolo": "B · Tre verifiche, una alla volta",
+    "voci": [
+      {
+        "n": 1,
+        "occhiello": "Punto di comparsa",
+        "titolo": "Da dove arriva l'acqua?",
+        "testo": "Osserva da fuori: sotto lo split, dietro il passaggio a parete o solo al terminale esterno.",
+        "img": "img/03-goccia.jpg",
+        "alt": "Primo piano della goccia sul bordo inferiore dell'unità interna",
+        "crop": "tall"
+      },
+      {
+        "n": 2,
+        "occhiello": "Percorso del tubo",
+        "titolo": "Che cosa si vede sul tubo?",
+        "testo": "Confronta pieghe, pendenza e tratto accessibile con lo schema d'installazione.",
+        "img": "img/03-tubo.jpg",
+        "alt": "Primo piano del tratto visibile del tubo di scarico fissato alla parete"
+      },
+      {
+        "n": 3,
+        "occhiello": "Terminale scarico",
+        "titolo": "L'estremità è corretta?",
+        "testo": "Deve essere libera, non immersa, e staccata dal suolo come prescritto.",
+        "display": "TERMINALE"
+      }
+    ]
+  },
+  "tabella": {
+    "titolo": "C · Se osservi → verifica successiva",
+    "intestazioni": ["Se osservi", "Verifica successiva"],
+    "righe": [
+      ["Acqua sotto lo split o a parete", "Interrompi l'uso e registra il punto. La perdita è interna: non riaccendere. Se il percorso è visibile da posizione sicura, annotane la configurazione."],
+      ["Acqua solo al terminale esterno", "Verifica che sia il terminale previsto. Se non c'è perdita interna, controlla sul modello dove dovrebbe scaricare la condensa. Passa al punto 3."],
+      ["Non si vede da dove arriva", "L'origine non è localizzata. Non aprire lo split per cercarla. Segna luogo e modalità in cui compariva e chiedi una verifica."],
+      ["Tubo con contropendenza o pieghe strette", "Correggi il percorso rispettando la pendenza minima del costruttore. Evita curve a raggio troppo piccolo."],
+      ["Terminale immerso o troppo alto", "Libera l'estremità e portala alla distanza dal suolo prevista dal modello, lontano da pozzanghere. Se l'acqua continua, torna al punto 1."],
+      ["Scarico a pompa di condensa", "Lo schema a gravità non basta: consulta il manuale del modello per tubi, livelli e allarmi pompa."]
+    ]
+  },
+  "checklist": {
+    "titolo": "Da raccogliere prima di decidere",
+    "voci": [
+      "Punto esatto dove compare l'acqua (sotto split, parete, terminale).",
+      "Modalità in corso (freddo, deumidifica, auto) e orario.",
+      "Foto del tratto di tubo accessibile e del terminale.",
+      "Modello esatto dell'unità interna per confrontare lo schema scarico."
+    ]
+  },
+  "limite": {
+    "titolo": "Il limite della tavola",
+    "testo": "Una perdita visibile non identifica da sola la causa: bacinella, tubo staccato, pendenza, pompa o isolante. Se il comportamento si ripete, serve la procedura del modello.",
+    "nota": "Riferimento di struttura: mappa 03 approvata. Dati di modello: manuale del costruttore."
+  },
+  "avvertenza": "Una perdita di condensa non prova che la bacinella o la pompa siano rotte. Non smontare lo split e non forzare lo scarico per verificarlo."
+}

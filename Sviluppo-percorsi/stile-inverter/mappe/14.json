@@ -1,0 +1,85 @@
+{
+  "numero": "14",
+  "area": "Comandi",
+  "sezioneA": "A · Dove guardare, senza smontare",
+  "kicker": "Diagnosi 14 / Comandi · Multisplit in attesa",
+  "titolo": "Nel multisplit un'unità resta in attesa",
+  "sottotitolo": "Impianto, modi e stato · dal sintomo alla prossima osservazione",
+  "intro": "Almeno uno split funziona. Prima verifica se gli apparecchi condividono davvero la stessa unità esterna. La tavola indica <b>dove guardare</b>, non quale pezzo sostituire.",
+  "cosa": {
+    "testo": "In un sistema multisplit, una unità interna non parte e resta in attesa mentre un'altra funziona. La tavola indica <b>dove guardare</b>, non quale pezzo sostituire.",
+    "nota": "Tavola generica: non è lo schema di un costruttore. Due unità nella stessa casa non sono necessariamente sullo stesso circuito."
+  },
+  "indizio": {
+    "testo": "Su alcuni multisplit la seconda unità può attendere quando le richieste confliggono. Confronta le richieste effettive e la tabella del modello, includendo il significato di Auto.",
+    "nota": "Cerca le sigle e gli abbinamenti nella documentazione impianto senza seguire tubi in zone non accessibili."
+  },
+  "spaccato": {
+    "img": "img/14-spaccato.jpg",
+    "alt": "Area di osservazione: unità esterna generica, due comandi e spia stato"
+  },
+  "componenti": [
+    { "lettera": "A", "nome": "Unità esterna", "descr": "Identifica l'abbinamento dai documenti.", "x": 0.3, "y": 0.4, "lato": "sx" },
+    { "lettera": "B", "nome": "Comando unità 1", "descr": "Richiede freddo o caldo.", "x": 0.15, "y": 0.65, "lato": "sx" },
+    { "lettera": "C", "nome": "Comando unità 2", "descr": "Richiede modo opposto o compatibile.", "x": 0.7, "y": 0.65, "lato": "dx" },
+    { "lettera": "D", "nome": "Spia attesa", "descr": "Lampegiante su alcuni multisplit.", "x": 0.75, "y": 0.3, "lato": "dx" }
+  ],
+  "confronto": null,
+  "verifiche": {
+    "titolo": "B · Tre verifiche, una alla volta",
+    "voci": [
+      {
+        "n": 1,
+        "occhiello": "Impianto",
+        "titolo": "Le due unità interne sono sullo stesso multisplit?",
+        "testo": "Cerca le sigle e gli abbinamenti nella documentazione impianto senza seguire tubi in zone non accessibili.",
+        "img": "img/14-v1.jpg",
+        "alt": "Unità esterna generica: identifica l'abbinamento dai documenti, non dal numero di split visibili",
+        "crop": "tall"
+      },
+      {
+        "n": 2,
+        "occhiello": "Modi",
+        "titolo": "Le unità richiedono modi incompatibili per questo sistema?",
+        "testo": "Confronta le richieste effettive e la tabella del modello, includendo il significato di Auto.",
+        "img": "img/14-v2.jpg",
+        "alt": "Due comandi illustrativi: l'uno chiede freddo, l'altro caldo"
+      },
+      {
+        "n": 3,
+        "occhiello": "Stato",
+        "titolo": "La spia corrisponde allo stato di attesa documentato?",
+        "testo": "Confronta indicatore, modello e condizioni di tutte le unità coinvolte.",
+        "img": "img/14-v3.jpg",
+        "alt": "Una spia lampeggiante può indicare attesa su alcuni multisplit: confronta la sequenza esatta"
+      }
+    ]
+  },
+  "tabella": {
+    "titolo": "C · Se osservi → verifica successiva",
+    "intestazioni": ["Se osservi", "Verifica successiva"],
+    "righe": [
+      ["Sì, condividono la stessa unità esterna", "Confronta i modi richiesti. Leggi l'impostazione di entrambe le unità."],
+      ["Non ho conferma dell'abbinamento", "Non diagnosticare un conflitto. Recupera lo schema. Se le unità sono indipendenti, usa il percorso di mancato avvio."],
+      ["I modi confliggono secondo il manuale", "Controlla se lo stato corrisponde all'attesa. Annota quale domanda è arrivata per ultima e la spia prevista."],
+      ["Le richieste sono già compatibili", "Non attribuire l'attesa ai modi. Osserva il riscontro della singola unità e l'eventuale codice."],
+      ["Sì, e la macchina risponde con modi compatibili", "Attesa coerente con il controllo multisplit. Non emergono motivi per indicare un ricambio da questa sola osservazione."],
+      ["Segnale diverso o attesa persistente con modi compatibili", "Documenta l'anomalia separatamente. Annota modello, sequenza e stato delle altre unità per la procedura specifica."]
+    ]
+  },
+  "checklist": {
+    "titolo": "Da raccogliere prima di decidere",
+    "voci": [
+      "Documentazione impianto: sigle unità interne ed esterna, schema abbinamenti.",
+      "Modi effettivamente richiesti su entrambe le unità (incluso Auto).",
+      "Sequenza esatta della spia/LED sull'unità in attesa.",
+      "Modello esatto del multisplit per tabella compatibilità modi."
+    ]
+  },
+  "limite": {
+    "titolo": "Il limite della tavola",
+    "testo": "Non trasferire sequenze o codici fra modelli. Due unità nella stessa casa non sono necessariamente sullo stesso circuito. Serve la documentazione dell'impianto.",
+    "nota": "Riferimento di struttura: mappa 14 approvata. Dati di modello: manuale del costruttore."
+  },
+  "avvertenza": "Non usare la tabella di una famiglia per un altro multisplit: verifica compatibilità di modi e spie nel manuale esatto."
+}

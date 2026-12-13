@@ -1,0 +1,94 @@
+{
+  "numero": "09",
+  "area": "Qualità dell'aria",
+  "sezioneA": "A · Dove guardare, senza smontare",
+  "kicker": "Diagnosi 09 / Qualità dell'aria",
+  "titolo": "Esce cattivo odore dallo split",
+  "sottotitolo": "Unità interna · dal sintomo alla prossima osservazione",
+  "intro": "Distingui subito odore di bruciato da odore non elettrico. Non usare il ciclo per riprodurre un sintomo anomalo.",
+  "cosa": {
+    "testo": "Dallo split esce un odore sgradevole. La tavola indica <b>dove guardare</b>, non quale pezzo sostituire.",
+    "nota": "Tavola generica: non è lo schema di un costruttore."
+  },
+  "indizio": {
+    "testo": "Il tipo di odore è il primo dato: bruciato = rischio elettrico, altro = manutenzione o ambiente.",
+    "nota": "Se c'è fumo o odore di bruciato, interrompi l'uso subito. Non riavviare per verificare."
+  },
+  "spaccato": {
+    "img": "img/09-spaccato.jpg",
+    "alt": "Spaccato realistico dell'unità interna con batteria, ventola, filtri e bacinella condensa"
+  },
+  "componenti": [
+    { "lettera": "A", "nome": "Filtri", "descr": "Trattengono polvere e odori; se saturi emettono odore.", "x": 0.3, "y": 0.25, "lato": "sx" },
+    { "lettera": "B", "nome": "Batteria", "descr": "Superficie bagnata: muffe e batteri se non asciuga.", "x": 0.5, "y": 0.5, "lato": "sx" },
+    { "lettera": "C", "nome": "Bacinella condensa", "descr": "Acqua stagnante = odori; scarico bloccato.", "x": 0.7, "y": 0.85, "lato": "dx" },
+    { "lettera": "D", "nome": "Componenti elettrici", "descr": "Cavi, scheda, motori: odore bruciato = rischio.", "x": 0.8, "y": 0.35, "lato": "dx" }
+  ],
+  "confronto": {
+    "titolo": "A1 · Odore: bruciato vs organico vs ambiente",
+    "tipo": "aria",
+    "sinistra": { "titolo": "Odore bruciato/elettrico", "testo": "Acuto, plastica, isolante: cavo, scheda, motore, compressore. Rischio incendio: interrompi subito." },
+    "destra": { "titolo": "Odore organico/muffa/ambiente", "testo": "Chiuso, umido, muffa, fumo cucina, animali: filtri, batteria, bacinella, aria ripresa dall'ambiente." },
+    "nota": "tipo odore guida l'azione immediata; confronta con manutenzione prevista. Disegno concettuale, non in scala.",
+    "fonte": "Mitsubishi Electric MSZ-AP · odore e condizioni anomale"
+  },
+  "verifiche": {
+    "titolo": "B · Tre verifiche, una alla volta",
+    "voci": [
+      {
+        "n": 1,
+        "occhiello": "Tipo",
+        "titolo": "Che odore è?",
+        "testo": "Bruciato (plastica, isolante, acido) = elettrico: ferma tutto. Muffa/chiuso/fumo/animali = organico/ambiente: prosegui.",
+        "img": "img/09-bocchetta.jpg",
+        "alt": "La bocchetta indica da dove arriva l'aria: non identifica la fonte dell'odore",
+        "crop": "tall"
+      },
+      {
+        "n": 2,
+        "occhiello": "Contesto",
+        "titolo": "L'odore era già nell'ambiente o solo all'uscita?",
+        "testo": "L'aria ripresa può portare odori cucina, fumo, animali, umidità. Spegni e annusa alla ripresa: se c'è anche lì, non è lo split.",
+        "img": "img/09-ripresa.jpg",
+        "alt": "Ripresa superiore: l'aria della stanza può portare odori nell'unità",
+        "crop": "tall"
+      },
+      {
+        "n": 3,
+        "occhiello": "Accesso",
+        "titolo": "I filtri accessibili hanno bisogno della manutenzione prevista?",
+        "testo": "Controlla filtri utente: polvere, muffe, intasati. Pulisci come da manuale. Se odore persiste, serve intervento su batteria/bacinella.",
+        "img": "img/09-filtri.jpg",
+        "alt": "Esempio di filtro accessibile all'utente; l'accesso dipende dal modello",
+        "crop": "tall"
+      }
+    ]
+  },
+  "tabella": {
+    "titolo": "C · Se osservi → verifica successiva",
+    "intestazioni": ["Se osservi", "Verifica successiva"],
+    "righe": [
+      ["Odore bruciato, plastica, acido, o c'è fumo", "Interrompi l'uso e non riavviare. Non aprire e non mascherare l'odore con prodotti: serve un tecnico."],
+      ["Odore muffa/chiuso e filtri sporchi/saturi", "Pulisci i filtri accessibili come da manuale. Se l'odore resta, chiedi una verifica della sua origine."],
+      ["Odore muffa persiste dopo pulizia filtri", "Batteria o bacinella: serve una verifica della sua origine, non accessibile all'utente. Non smontare."],
+      ["Odore cucina/fumo/animali solo all'uscita", "L'aria ripresa porta odori ambiente: verifica ripresa, filtraggio, aerazione locale."],
+      ["Odore solo all'avvio dopo fermo lungo", "Residui su batteria o bacinella dopo un fermo: annota se l'odore si attenua con l'uso normale e se torna."]
+    ]
+  },
+  "checklist": {
+    "titolo": "Da raccogliere prima di decidere",
+    "voci": [
+      "Tipo preciso odore (bruciato, muffa, chiuso, fumo, chimico, altro).",
+      "Se odore c'è anche all'ingresso aria (ripresa) o solo in mandata.",
+      "Stato filtri accessibili e ultima pulizia.",
+      "Se c'è acqua visibile in bacinella o perdite.",
+      "Modello esatto per manutenzione prevista su manuale."
+    ]
+  },
+  "limite": {
+    "titolo": "Il limite della tavola",
+    "testo": "L'odore non identifica da solo la fonte: filtri, batteria, bacinella, componenti elettrici o aria ambiente. Se odore bruciato o persiste dopo manutenzione base, serve la procedura del modello.",
+    "nota": "Riferimento di struttura: mappa 09 approvata. Dati di modello: manuale del costruttore."
+  },
+  "avvertenza": "Con fumo o odore di bruciato interrompi l'uso e non riavviare."
+}

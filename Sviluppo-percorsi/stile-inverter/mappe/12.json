@@ -1,0 +1,85 @@
+{
+  "numero": "12",
+  "area": "Comandi",
+  "sezioneA": "A · Dove guardare, senza smontare",
+  "kicker": "Diagnosi 12 / Comandi · Velocità ventola interna",
+  "titolo": "Non cambia la velocità della ventola interna",
+  "sottotitolo": "Comando e risposta unità · dal sintomo alla prossima osservazione",
+  "intro": "Il comando cambia sul display ma il flusso sembra uguale. Prima separa velocità bloccata dalla modalità e risposta mancante.",
+  "cosa": {
+    "testo": "Il display del telecomando mostra un cambio di velocità ma il flusso d'aria non varia. La tavola indica <b>dove guardare</b>, non quale pezzo sostituire.",
+    "nota": "Tavola generica: non è lo schema di un costruttore."
+  },
+  "indizio": {
+    "testo": "Il blocco in un modo previsto non equivale a un comando non ricevuto. Verifica sul manuale se la velocità è regolabile nel modo scelto.",
+    "nota": "Bip assente o display del telecomando acceso non bastano da soli. Un confronto fra modalità diverse non isola la velocità."
+  },
+  "spaccato": {
+    "img": "img/12-spaccato.jpg",
+    "alt": "Area di osservazione: telecomando, spia unità e bocchetta generici"
+  },
+  "componenti": [
+    { "lettera": "A", "nome": "Simboli comando", "descr": "Velocità e modalità sul display.", "x": 0.2, "y": 0.25, "lato": "sx" },
+    { "lettera": "B", "nome": "Spia unità", "descr": "Riscontro visivo della ricezione.", "x": 0.75, "y": 0.55, "lato": "dx" },
+    { "lettera": "C", "nome": "Bocchetta", "descr": "Punto d'osservazione del flusso.", "x": 0.3, "y": 0.8, "lato": "sx" },
+    { "lettera": "D", "nome": "Modalità attiva", "descr": "Auto, silent, dry possono bloccare la velocità.", "x": 0.7, "y": 0.2, "lato": "dx" }
+  ],
+  "confronto": null,
+  "verifiche": {
+    "titolo": "B · Tre verifiche, una alla volta",
+    "voci": [
+      {
+        "n": 1,
+        "occhiello": "Modo",
+        "titolo": "La modalità scelta permette di variare la velocità?",
+        "testo": "Leggi modo e simbolo della velocità sul comando. Controlla se è attiva una funzione automatica, silenziosa o deumidificazione.",
+        "img": "img/12-v1.jpg",
+        "alt": "Simboli esemplificativi del comando: verifica sul manuale se la velocità è regolabile nel modo scelto",
+        "crop": "tall"
+      },
+      {
+        "n": 2,
+        "occhiello": "Riscontro",
+        "titolo": "L'unità dà il riscontro previsto quando cambi livello?",
+        "testo": "Osserva ciò che il modello indica per una modifica ricevuta, senza invii ripetuti.",
+        "img": "img/12-v2.jpg",
+        "alt": "La spia è solo uno dei riscontri possibili: posizione e significato variano"
+      },
+      {
+        "n": 3,
+        "occhiello": "Flusso",
+        "titolo": "Il flusso cambia a parità di condizioni?",
+        "testo": "Confronta due livelli consentiti nella stessa modalità e con la stessa direzione dell'aria.",
+        "img": "img/12-v3.jpg",
+        "alt": "La bocchetta resta il punto d'osservazione, senza strumenti inseriti nella griglia"
+      }
+    ]
+  },
+  "tabella": {
+    "titolo": "C · Se osservi → verifica successiva",
+    "intestazioni": ["Se osservi", "Verifica successiva"],
+    "righe": [
+      ["Il manuale dice che in questo modo non è regolabile", "Limite previsto. Non cercare un guasto alla ventola partendo da un comando non disponibile."],
+      ["La velocità è regolabile in questo modo", "Cerca il riscontro dell'unità. Se non ci sono anomalie, confronta due livelli normali consentiti."],
+      ["Il comando sembra ricevuto", "Confronta il flusso. Mantieni uguali modalità e posizione di osservazione."],
+      ["Non c'è il riscontro previsto", "Isola il comando prima della ventola. Usa il percorso «Il telecomando non comanda lo split» per distinguere invio e ricezione."],
+      ["Sì, si nota una differenza", "La risposta è presente. Se rimane un problema di resa, valuta il percorso dedicato al raffreddamento."],
+      ["Non vedo variazioni in modi che le permettono", "Documenta una risposta mancante. Annota livelli, modalità e riscontro, poi consulta la procedura del modello prima di indicare un componente."]
+    ]
+  },
+  "checklist": {
+    "titolo": "Da raccogliere prima di decidere",
+    "voci": [
+      "Modalità effettiva e simbolo velocità sul comando.",
+      "Se il manuale prevede velocità regolabile in quella modalità.",
+      "Riscontro visivo dell'unità (spia, bip, display) al cambio livello.",
+      "Confronto flusso tra due livelli consentiti, stessa modalità e direzione."
+    ]
+  },
+  "limite": {
+    "titolo": "Il limite della tavola",
+    "testo": "La sola mancata variazione di flusso non identifica motore, collegamento o comando. Serve la procedura del modello per isolare il componente.",
+    "nota": "Riferimento di struttura: mappa 12 approvata. Dati di modello: manuale del costruttore."
+  },
+  "avvertenza": "Non verificare la rotazione con le dita, utensili o nastri nella bocchetta. Non forzare invii ripetuti dal telecomando."
+}
