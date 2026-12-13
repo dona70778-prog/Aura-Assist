@@ -14,6 +14,15 @@ def add_home(orig,dest,home,other,lang):
  s=orig.read_text(encoding='utf-8')
  m=re.search(r'<body\b[^>]*>',s,re.I)
  assert m,orig
+ # Old copies of the home page still link to this Italian index for both languages.
+ if lang=='it' and dest.parent.name=='mappe-stile' and dest.name=='index.html':
+  s=s.replace('</head>', '''<script>
+try {
+ if (localStorage.getItem('aura-web-language') === 'en') location.replace('./index-en.html');
+} catch {}
+</script>
+</head>''',1)
+  m=re.search(r'<body\b[^>]*>',s,re.I)
  dest.write_text(s[:m.end()]+nav(home,other,lang)+s[m.end():],encoding='utf-8')
 for lang,name,other in (('it','catalogo-15.html','catalogo-15-en.html'),('en','catalogo-15-en.html','catalogo-15.html')):
  add_home(src/name,out/name,'./',other,lang)
