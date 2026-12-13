@@ -71,9 +71,11 @@ class _HomePageState extends State<HomePage> {
       ..setJavaScriptMode(JavaScriptMode.unrestricted)
       ..setNavigationDelegate(
         NavigationDelegate(
-          onNavigationRequest: (request) => _onNavigationRequest(request, _catalogAssets),
+          onNavigationRequest: (request) =>
+              _onNavigationRequest(request, _catalogAssets),
           onPageFinished: (_) {
-            if (mounted && !_catalogFailed) setState(() => _catalogReady = true);
+            if (mounted && !_catalogFailed)
+              setState(() => _catalogReady = true);
           },
           onWebResourceError: (error) {
             if (mounted && error.isForMainFrame == true) {
@@ -89,7 +91,8 @@ class _HomePageState extends State<HomePage> {
       ..setJavaScriptMode(JavaScriptMode.unrestricted)
       ..setNavigationDelegate(
         NavigationDelegate(
-          onNavigationRequest: (request) => _onNavigationRequest(request, _mapAssets),
+          onNavigationRequest: (request) =>
+              _onNavigationRequest(request, _mapAssets),
           onPageFinished: (_) {
             if (mounted && !_mapFailed) setState(() => _mapReady = true);
           },
@@ -106,15 +109,23 @@ class _HomePageState extends State<HomePage> {
     _start();
   }
 
-  NavigationDecision _onNavigationRequest(NavigationRequest request, Set<String> allowedAssets) {
+  NavigationDecision _onNavigationRequest(
+    NavigationRequest request,
+    Set<String> allowedAssets,
+  ) {
     final uri = Uri.tryParse(request.url);
     if (request.isMainFrame && uri != null && uri.scheme == 'file') {
       final path = uri.path;
-      if (allowedAssets.any((asset) => path == '/android_asset/flutter_assets/$asset')) {
+      if (allowedAssets.any(
+        (asset) => path == '/android_asset/flutter_assets/$asset',
+      )) {
         return NavigationDecision.navigate;
       }
     }
-    if (request.isMainFrame && uri != null && uri.scheme == 'https' && uri.host.isNotEmpty) {
+    if (request.isMainFrame &&
+        uri != null &&
+        uri.scheme == 'https' &&
+        uri.host.isNotEmpty) {
       _openExternal(uri);
       return NavigationDecision.prevent;
     }
@@ -166,7 +177,9 @@ class _HomePageState extends State<HomePage> {
       await _platform.invokeMethod<void>('openLink', uri.toString());
     } catch (_) {
       if (mounted)
-        _toast(t('Impossibile aprire il browser.', 'Could not open the browser.'));
+        _toast(
+          t('Impossibile aprire il browser.', 'Could not open the browser.'),
+        );
     }
   }
 
@@ -177,40 +190,61 @@ class _HomePageState extends State<HomePage> {
   }
 
   Future<void> _changeLanguage(String value) async {
-    if (_checking || _language == value || (!_catalogReady && !_catalogFailed) || (!_mapReady && !_mapFailed)) return;
+    if (_checking || _language == value) return;
     setState(() => _language = value);
     try {
       await _platform.invokeMethod<void>('language', value);
     } catch (_) {}
-    if (mounted) await _loadCurrent();
+    if (mounted && _currentIndex == 0) await _loadCurrent();
   }
 
   Future<void> _update() async {
     if (_checking) return;
     setState(() => _checking = true);
     try {
-      final release = await fetchUpdate(_version).timeout(const Duration(seconds: 35));
+      final release = await fetchUpdate(_version)
+          .timeout(const Duration(seconds: 35));
       if (!mounted) return;
       if (release == null) {
-        _toast(t('Aura Assist è già aggiornato.', 'Aura Assist is up to date.'));
+        _toast(
+          t('Aura Assist è già aggiornato.', 'Aura Assist is up to date.'),
+        );
         return;
       }
       final confirmed = await showDialog<bool>(
         context: context,
         builder: (context) => AlertDialog(
-          title: Text(t('Disponibile la ${release.version}', 'Version ${release.version} is available')),
-          content: Text(t(
-            "Scarica la versione ufficiale da GitHub. Dopo il controllo della firma, Android ti chieder\u00e0 di confermare l'installazione.",
-            'Download the official release from GitHub. Once the signature is verified, Android will ask you to confirm installation.',
-          )),
+          title: Text(
+            t(
+              'Disponibile la ${release.version}',
+              'Version ${release.version} is available',
+            ),
+          ),
+          content: Text(
+            t(
+              "Scarica la versione ufficiale da GitHub. Dopo il controllo della firma, Android ti chieder\u00e0 di confermare l'installazione.",
+              'Download the official release from GitHub. Once the signature is verified, Android will ask you to confirm installation.',
+            ),
+          ),
           actions: [
-            TextButton(onPressed: () => Navigator.pop(context, false), child: Text(t('Annulla', 'Cancel'))),
-            FilledButton(onPressed: () => Navigator.pop(context, true), child: Text(t('Scarica', 'Download'))),
+            TextButton(
+              onPressed: () => Navigator.pop(context, false),
+              child: Text(t('Annulla', 'Cancel')),
+            ),
+            FilledButton(
+              onPressed: () => Navigator.pop(context, true),
+              child: Text(t('Scarica', 'Download')),
+            ),
           ],
         ),
       );
       if (!mounted || confirmed != true) return;
-      _toast(t('Download e verifica dell\'aggiornamento...', 'Downloading and checking the update...'));
+      _toast(
+        t(
+          'Download e verifica dell\'aggiornamento...',
+          'Downloading and checking the update...',
+        ),
+      );
       final state = await _platform.invokeMethod<String>('install', {
         'url': release.url,
         'sha': release.sha,
@@ -218,20 +252,29 @@ class _HomePageState extends State<HomePage> {
       });
       if (!mounted) return;
       if (state == 'permission') {
-        _toast(t(
-          "Consenti l'installazione per Aura Assist, poi torna e tocca Aggiorna.",
-          'Allow installations from Aura Assist, then return and tap Update.',
-        ));
+        _toast(
+          t(
+            "Consenti l'installazione per Aura Assist, poi torna e tocca Aggiorna.",
+            'Allow installations from Aura Assist, then return and tap Update.',
+          ),
+        );
       }
     } on PlatformException {
       if (mounted)
-        _toast(t(
-          'Aggiornamento non installato: download, firma o installazione non verificati.',
-          'Update not installed: download, signature or installation could not be verified.',
-        ));
+        _toast(
+          t(
+            'Aggiornamento non installato: download, firma o installazione non verificati.',
+            'Update not installed: download, signature or installation could not be verified.',
+          ),
+        );
     } catch (_) {
       if (mounted)
-        _toast(t('Non riesco a verificare la release su GitHub. Riprova con internet.', 'Could not verify the GitHub release. Try again when online.'));
+        _toast(
+          t(
+            'Non riesco a verificare la release su GitHub. Riprova con internet.',
+            'Could not verify the GitHub release. Try again when online.',
+          ),
+        );
     } finally {
       if (mounted) setState(() => _checking = false);
     }
@@ -257,7 +300,10 @@ class _HomePageState extends State<HomePage> {
           _version.isEmpty ? 'Aura Assist' : 'Aura Assist \u00b7 $_version',
           overflow: TextOverflow.ellipsis,
         ),
-        titleTextStyle: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16),
+        titleTextStyle: const TextStyle(
+          fontWeight: FontWeight.w700,
+          fontSize: 16,
+        ),
         backgroundColor: const Color(0xFF102B4B),
         foregroundColor: Colors.white,
         actions: [
@@ -284,7 +330,10 @@ class _HomePageState extends State<HomePage> {
             icon: _checking
                 ? const SizedBox.square(
                     dimension: 15,
-                    child: CircularProgressIndicator(strokeWidth: 2, color: Colors.white),
+                    child: CircularProgressIndicator(
+                      strokeWidth: 2,
+                      color: Colors.white,
+                    ),
                   )
                 : const Icon(Icons.system_update_alt, size: 19),
             label: Text(t('Aggiorna', 'Update')),
@@ -303,7 +352,12 @@ class _HomePageState extends State<HomePage> {
                   color: const Color(0xFFF4F7FB),
                   child: Center(
                     child: failed
-                        ? FilledButton(onPressed: _loadCurrent, child: Text(t('Riprova ad aprire', 'Retry opening')))
+                        ? FilledButton(
+                            onPressed: _loadCurrent,
+                            child: Text(
+                              t('Riprova ad aprire', 'Retry opening'),
+                            ),
+                          )
                         : const CircularProgressIndicator(),
                   ),
                 ),
@@ -323,7 +377,7 @@ class _HomePageState extends State<HomePage> {
           NavigationDestination(
             icon: const Icon(Icons.map_outlined),
             selectedIcon: const Icon(Icons.map),
-            label: t('Mappe', 'Maps'),
+            label: t('Mappe', 'Maps (IT)'),
           ),
         ],
       ),

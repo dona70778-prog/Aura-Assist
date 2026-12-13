@@ -18,7 +18,16 @@ import java.util.concurrent.atomic.AtomicBoolean
 
 class MainActivity : FlutterActivity() {
     private val downloading = AtomicBoolean(false)
-    private val repo = "/dona70778-prog/aura-assist/releases/download/"
+
+    private fun isOfficialAsset(address: String, version: String): Boolean {
+        val parts = address.split('/')
+        return parts.size == 9 &&
+            parts[0] == "https:" && parts[1].isEmpty() && parts[2] == "github.com" &&
+            parts[3].equals("dona70778-prog", ignoreCase = true) &&
+            parts[4].equals("aura-assist", ignoreCase = true) &&
+            parts[5] == "releases" && parts[6] == "download" &&
+            parts[7] == "v$version" && parts[8] == "AuraAssist-Android-v$version.apk"
+    }
     private val prefs by lazy { getSharedPreferences("aura_settings", MODE_PRIVATE) }
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
@@ -73,8 +82,7 @@ class MainActivity : FlutterActivity() {
         if (!checksum.matches(Regex("[a-f0-9]{64}")) || !version.matches(Regex("[0-9]+[.][0-9]+[.][0-9]+")) ||
             uri.scheme != "https" || !uri.host.equals("github.com", true) || uri.port != -1 ||
             !uri.userInfo.isNullOrEmpty() || uri.query != null || uri.fragment != null ||
-            !uri.path.orEmpty().startsWith(repo + "v" + version + "/") ||
-            uri.lastPathSegment != "AuraAssist-Android-v$version.apk") {
+            !isOfficialAsset(link, version)) {
             result.error("INPUT", null, null)
             return
         }

@@ -4,6 +4,23 @@ import 'dart:io';
 const releaseOwner = 'dona70778-prog';
 const releaseRepo = 'aura-assist';
 
+String? _officialAssetUrl(Object? link, String version, String name) {
+  if (link is! String) return null;
+  final parts = link.split('/');
+  if (parts.length != 9 ||
+      parts[0] != 'https:' ||
+      parts[1].isNotEmpty ||
+      parts[2] != 'github.com' ||
+      parts[3].toLowerCase() != releaseOwner ||
+      parts[4].toLowerCase() != releaseRepo ||
+      parts[5] != 'releases' ||
+      parts[6] != 'download' ||
+      parts[7] != 'v$version' ||
+      parts[8] != name)
+    return null;
+  return link;
+}
+
 List<int>? parseVersion(String value) {
   final m = RegExp(r'^v?([0-9]{1,6})[.]([0-9]{1,6})[.]([0-9]{1,6})$')
       .firstMatch(value);
@@ -38,16 +55,19 @@ AuraRelease? readUpdate(Object? data, String installed) {
   if (compareVersions(newer, current) <= 0) return null;
   final version = newer.join('.');
   final name = 'AuraAssist-Android-v$version.apk';
-  final url =
-      'https://github.com/$releaseOwner/$releaseRepo/releases/download/v$version/$name';
   final assets = data['assets'];
   if (assets is List) {
     for (final asset in assets) {
       if (asset is! Map ||
           asset['name'] != name ||
-          asset['state'] != 'uploaded' ||
-          asset['browser_download_url'] != url)
+          asset['state'] != 'uploaded')
         continue;
+      final url = _officialAssetUrl(
+        asset['browser_download_url'],
+        version,
+        name,
+      );
+      if (url == null) continue;
       final digest = asset['digest'];
       final size = asset['size'];
       if (digest is String &&

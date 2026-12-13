@@ -28,6 +28,29 @@ void main() {
     expect(r?.version, '1.2.0');
     expect(r?.sha, 'a' * 64);
   });
+  test('GitHub canonical repository capitalization is accepted', () {
+    final mixed = url.replaceFirst('aura-assist', 'Aura-Assist');
+    expect(readUpdate(metadata(mixed), '1.1.0')?.url, mixed);
+  });
+  test('the release path and filename are pinned', () {
+    for (final bad in [
+      url.replaceFirst('dona70778-prog', 'another-owner'),
+      url.replaceFirst('aura-assist', 'other-project'),
+      url.replaceFirst('github.com', 'other@github.com'),
+      url.replaceFirst('github.com', 'github.com:443'),
+      url.replaceFirst('/download/', '/download//'),
+      url.replaceFirst('/$name', '/other/$name'),
+      url.replaceFirst('AuraAssist', 'auraassist'),
+      '$url?x=1',
+      '$url#fragment',
+    ]) {
+      expect(
+        () => readUpdate(metadata(bad), '1.1.0'),
+        throwsFormatException,
+        reason: bad,
+      );
+    }
+  });
   test('same and older releases do not update', () {
     expect(readUpdate(metadata(url), '1.2.0'), isNull);
     expect(readUpdate(metadata(url), '1.12.0'), isNull);
