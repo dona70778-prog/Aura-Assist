@@ -1,6 +1,10 @@
 # Aura Assist
 
-Progetto separato per consultare i guasti dei climatizzatori con tavole illustrate. Stato: prototipo web offline; nessuna build Android e nessuna pubblicazione GitHub.
+Progetto separato per consultare i guasti dei climatizzatori con tavole illustrate. Stato: prototipo web offline collaudato; app Android v1.0.0 pubblicata come [Release GitHub](https://github.com/dona70778-prog/aura-assist/releases/tag/v1.0.0) su richiesta esplicita (13/12/2026).
+
+## App Android
+
+`App-Android/` contiene il wrapper Flutter + WebView del catalogo approvato. L'APK firmato v1.0.0 (`AuraAssist-Android-v1.0.0.apk`, 52,5 MB) è allegato alla Release; il keystore di firma resta solo sul PC e non va pubblicato. Build e aggiornamento del contenuto: `App-Android/README.md`.
 
 ## Da dove partire
 
