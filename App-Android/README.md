@@ -2,7 +2,7 @@
 
 Wrapper Android (Flutter + WebView) del prototipo browser approvato
 `../Prototipo/Aura-Assist-catalogo-15.html`, copiato in `assets/catalogo-15.html`.
-L'app è autosufficiente: il catalogo funziona offline come nel browser.
+L'app usa due cataloghi offline (italiano e inglese). Il selettore IT/EN ricorda l'ultima scelta. I collegamenti HTTPS ai manuali si aprono nel browser di sistema.
 
 ## Build
 
@@ -52,3 +52,7 @@ Aura Assist è una guida visiva per tecnici della climatizzazione: dal sintomo
 a un'osservazione o misura, poi alla verifica successiva. Le illustrazioni sono
 originali e generiche; per i modelli reali vale il manuale ufficiale della
 stessa variante. Vedi il README principale del progetto.
+## Aggiornamenti da GitHub
+
+Il tasto Aggiorna consulta l'ultima release stabile di `dona70778-prog/aura-assist`. Usare un tag `vX.Y.Z` e chiamare l'APK `AuraAssist-Android-vX.Y.Z.apk`. Il download è limitato alla release ufficiale, richiede il checksum SHA-256 dell'asset e controlla che pacchetto, certificato e codice versione siano compatibili. Il download non installa da solo: la conferma è di Android. Il catalogo resta offline.
+Non distribuire mai una build con firma debug come aggiornamento. Conservare il pacchetto `it.auraassist.aura_assist` e il certificato della release 1.0.0.

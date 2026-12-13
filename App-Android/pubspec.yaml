@@ -1,7 +1,7 @@
 name: aura_assist
 description: "Aura Assist: guida visiva per tecnici della climatizzazione, dal sintomo alla verifica."
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.0.1+2
 
 environment:
   sdk: ^3.13.7
@@ -20,3 +20,4 @@ flutter:
   uses-material-design: true
   assets:
     - assets/catalogo-15.html
+    - assets/catalogo-15-en.html

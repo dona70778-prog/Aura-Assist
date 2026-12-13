@@ -1,0 +1,172 @@
+Stops during the hottest hours|Cooling|The room is still warm when the split unit stops. Direct sun is a clue, not a diagnosis.|A protection stop does not identify a failed part. If electrical protection trips or there is smoke, stop using the unit and do not reproduce the event.
+Airflow|Is the outdoor unit able to exchange air?|Check the visible intake, outlet and nearby objects. Compare the clearances with the installation drawing for the exact model.
+I can see a removable obstruction|Clear it only if safe. Fixed barriers or inadequate clearances need an installation check. If it persists, record what the fan did.|2
+Clearances match the manual|Record the ambient conditions and continue with the fan sequence. Sun exposure alone does not identify a fault.|2
+Required clearances unknown|Identify the exact model and find its installation instructions. Record what you already observed without repeating the stop.|2
+Fan|What did the fan do before the stop?|From a safe distance, use what you already saw or heard. A fan stopped after shutdown does not prove that it failed beforehand.
+Airflow dropped first|Record the order of events and compare it with the model's service procedure. Do not select a replacement yet.|3
+It was running, or I could not see it|Record what is known; move to visible or stored signals without assuming ventilation was normal.|3
+Signal|Was a code or light left on?|Before a restart, note the exact code or light pattern, time, model and outside conditions.
+Code or light recorded|Use the exact signal to find the manufacturer's procedure. It does not identify a replacement by itself.|-
+No signal to record|Document what happened and consult the exact service procedure or history. Do not force another stop.|-
+
+Runs but does not cool|Cooling|Check air movement and paired air-temperature readings before assigning a refrigerant-side fault.|A low temperature difference alone does not prove low charge. Record model, mode, fan setting and test conditions.
+Airflow|Is the airflow normal for this fan setting?|Compare at the same fan speed, looking for visible intake or supply restrictions. Follow the manual for user-accessible filters.
+Weak flow or visible restriction|Start with the air path. Remove only safe obstructions as the manual allows and compare under the same conditions.|-
+Normal flow, no visible restriction|Record the configuration and move to return-air temperature.|2
+Airflow cannot be assessed|Log temperatures if useful, but do not use an isolated reading to identify the cause.|2
+Return|Record return-air temperature|Measure the incoming air at the point and under the conditions specified by the model. Do not measure the grille surface.
+Return reading recorded|Pair it with a supply reading from the same test and mode.|3
+Test conditions are unstable|Mark the reading as not comparable. Only repeat under the manufacturer's conditions if safe.|-
+Supply|Record supply-air temperature|Measure the outgoing air as specified, then pair it with the return measurement. Compare only with the model's documented conditions.
+Difference below the manual's reference|If airflow is normal, note operation of the outdoor unit and any signals, then use the model-specific procedure.|-
+Supply is cool but the room stays warm|Check air distribution and how room temperature changes. Cool supply air alone does not prove adequate room cooling.|-
+No reference for this model|Keep the result as an observation, not as a pass or fail.|-
+
+Indoor unit drips|Drainage|Locate where water appears, then follow the visible path where it ought to drain.|Stop using the unit if water leaks indoors. Do not restart to reproduce it or touch water near electrical parts.
+Location|Where does water first appear?|Observe from outside the enclosure. Distinguish under the indoor unit, around the wall opening, and the intended outdoor drain outlet.
+Indoor unit or indoor wall|Stop using it. Note the leak point and continue only if the drain route can be observed safely.|2
+Only at the outdoor drain outlet|Confirm that it is the intended condensate outlet; then check whether the end is unobstructed.|3
+The source is not visible|Do not open the unit. Note where and when water appeared and have the installation checked.|-
+Route|What is visible along the drain route?|On a gravity drain, compare the visible bends and fall with the installation drawing. A pump can change the route.
+A kink or rising section is visible|Mark its location and check what the model permits. Also document the drain outlet.|3
+No visible issue, or the route is hidden|A clear-looking exterior does not prove that the drain is clear. Record where access stops.|3
+Outlet|Is the visible end of the drain unobstructed?|Observe whether the outlet is submerged, obstructed or at the intended location. A dry outlet alone does not prove a blockage.
+Submerged or visibly obstructed|Document the outlet and compare it with the installation drawing. Do not restart to reproduce an indoor leak.|-
+Only normal outdoor discharge|If there is no indoor leakage, compare the outlet and behaviour with the manufacturer's instructions.|-
+Indoor leakage without a clear origin|Report the leak point, visible drain route and outlet. Do not restart it for confirmation.|-
+
+Powers on but does not start|Controls|A display or indicator lights up, but the normal cycle does not start.|A lit indicator and a stopped outdoor fan do not prove that the control board, fan or compressor has failed. If protection trips or there is a burning smell, stop and do not try again.
+Demand|Is the controller requesting operation?|Check mode, room temperature versus setpoint, and start timer. Look for the model's expected acknowledgement, not just a lit remote display.
+Timer active or setpoint already reached|There may be no demand. Check settings against the manual before treating the delay as a fault.|-
+Demand present but the cycle does not start|Note when the unit acknowledged the command, and check its specified delay.|2
+Not sure the indoor unit responds|Separate a controller display from real reception. Look for the unit's own indication.|3
+Delay|Is it still within the specified delay?|After a stop or mode change, consult the delay specified for this model. Do not keep pressing Start.
+Starts within the documented delay|The sequence is consistent with the model's waiting period. Note recurrent stops that do not match these conditions.|-
+Still stopped beyond the specified delay|Document demand, timing and the behaviour of both units; check indicators without forcing a restart.|3
+No documented time to compare|Find the exact manual and record codes or indicators; do not assume a universal delay.|3
+Signal|Is there an error code or blinking light?|Before attempting a restart, note the exact signal, model, mode and what both units are doing.
+Code or flashing indicator|Use the manufacturer procedure for that exact signal. Do not select a replacement from the code alone.|-
+Valid demand, remains stopped and no signal|Record timing, observed behaviour and the model. Use the model's procedure without forcing a start.|-
+Protection tripped or burning smell|Stop using the equipment. Do not reset protection repeatedly or open electrical enclosures.|-
+
+Airflow pauses in heating|Heating|Warm air was flowing before the pause. The key observation is whether heat returns afterward.|Do not interrupt an expected defrost cycle by repeatedly restarting the unit.
+Timing|When did airflow stop?|Note whether it was already heating and whether the room was close to the setpoint.
+It was heating and the room is still cold|Look for outdoor defrost signs without forcing a new cycle.|2
+Room was already at setpoint|Compare the room response with the manual. If heat does not return on demand, observe the outdoor unit.|2
+Defrost|What happens outside during the pause?|From a safe place, note the time and any frost, vapour or water. One clue is not enough on its own.
+Vapour or water, no unusual signal|Check whether warm air resumes within the model's documented behaviour.|3
+Outdoor unit cannot be safely observed|Record duration and whether airflow returns or a signal remains.|3
+Recovery|Does warm airflow resume?|Compare timing and the observed sequence with the exact manual; there is no universal duration.
+Warm airflow returns|The sequence is compatible with a planned pause. Track duration and frequency if comfort is affected.|-
+Stopped or reporting an error|Record the signal and the state of both units. Use the exact service procedure without forcing a restart.|-
+
+Ice forms on the outdoor unit|Heating|Compare a thin frost layer with ice that stays after a cycle or interferes with the fan.|Do not scrape ice, use hot water or approach the fan grille.
+Appearance|Where is the ice and what does it look like?|From outside, distinguish a film on the coil from a heavy deposit near the base or grille.
+Thin layer on the coil in heating|Observe what changes after the documented pause, without touching the unit.|2
+Heavy ice near the fan grille|If the ice could reach the fan, stop using the unit and document the spot without attempting removal.|-
+After the cycle|Does frost retreat and heating return?|Compare before and after without forcing defrost or a restart.
+Frost retreats and heat returns|This is compatible with defrost. If water or ice remains at the bottom, check where it goes.|3
+It stays or increases and output drops|Record conditions, duration and indicators. Persistent ice alone does not establish a shortage of refrigerant.|-
+Base|Where does the meltwater go?|Look for a puddle or ice near the unit or on a walkway; do not move fittings.
+Water drains with no visible pooling|Compare the drainage with the installation manual; frost alone does not show a blocked outlet.|-
+It pools or freezes|Avoid the slippery area and document the pooling. Check the base and drainage layout against the installation manual.|-
+
+Outdoor unit drips|Drainage|Separate water at the bottom pan, cold pipework and the intended collection point.|An outdoor drip is not an indoor leak. Do not remove panels to trace water.
+Origin|Where is the water coming from?|Observe whether it is from the base, a pipe joint or somewhere else. Make a note of where it goes.
+From the base or outdoor joint|Record heating, cooling or dry mode and move to timing.|2
+Water is actually indoors|Stop using the unit and use the indoor-unit drip path.|-
+Mode|When does water appear?|Relate the water to the mode, pauses and recovery. The model may distinguish defrost meltwater from condensation on cold pipes.
+After a heating pause|Compare with the model and look at where the water drains.|3
+In cooling, or source still uncertain|Observe only the accessible area, without touching fittings; continue to the route.|3
+Drainage|Does the water reach its intended destination?|Look for pooling, a wet wall or water near electrical parts or a walkway.
+Drains to the intended location|If there are no other symptoms and the manual describes it, record it as expected behaviour.|-
+Pools, freezes or wets a problem area|Avoid the area and have the drainage layout checked against the installation instructions.|-
+
+Noisy while running|Noise|The useful clues are the location, phase of operation and whether the sound is new or increasing.|Do not touch vibrating equipment, approach a moving fan, or repeat a test after harsh scraping.
+Location|Where does the sound appear to come from?|Distinguish indoor unit, outdoor unit and wall or mount. Sound can travel through a wall.
+Louder at the wall or base|Note whether the sound changes from startup to steady operation.|2
+Strong metallic or scraping sound|Stop the unit if abnormal and do not reproduce the sound. Record its apparent location without opening anything.|-
+Timing|Is it brief or continuous?|Record whether it appears at startup, at a phase change or throughout ordinary operation.
+Brief and always in the same phase|Compare it with documented normal sounds; continue to check associated symptoms.|3
+New, continuous or increasing|Record timing, location and intensity. Continue only with safe observations of existing symptoms.|3
+Other clues|Any reduced output, indicator or strong vibration?|Record mode, phase, signal and location without forcing a new test.
+No other sign, and the manual describes the sound|Record the sequence. Reassess if the sound changes or grows.|-
+Another symptom or severe noise|Stop at the observations and consult the model's procedure. Do not identify the compressor or fan from sound alone.|-
+
+Unpleasant smell from the indoor unit|Air quality|Distinguish a burning smell immediately from a non-electrical odour.|If there is smoke or a burning smell, stop using the unit and do not restart.
+Type|What kind of smell was it?|Use what was already noticed. Do not put your face near the outlet or restart to smell it again.
+Burning smell or smoke|Stop using the unit. Do not reopen, restart or mask it with products.|-
+Not a burning smell|Record when it appears and whether it is also present in the room.|2
+Context|Was it already in the room or only at the outlet?|Note first use, time since last use, and any smell already present in the room.
+It was also noticeable in the room|Consider an environmental source. If it stays confined to the outlet, check the user-accessible items.|3
+Only at the unit|Check the user maintenance instructions without opening technical compartments.|3
+Filters|Are user-accessible filters due for maintenance?|With the unit stopped, follow only the user-accessible checks in the manual. Visible dirt is not proof of the source.
+Maintenance overdue or dirt visible|Follow the model's prescribed cleaning. If odour persists, have the source checked.|-
+Filters clean, inaccessible, or odour persists|Document the conditions and have it checked without disassembling the unit.|-
+
+Remote control does not operate the unit|Controls|A lit remote display does not prove that the indoor unit receives the command.|Do not open the unit or bypass its receiver or protection.
+Controller|Does the display respond to key presses?|For battery remotes, check display, battery type and polarity against the manual.
+Display is blank, dim or static|Check the specified batteries. If the display returns but the unit does not respond, check reception.|2
+Display responds but the unit does not|Note the command that failed and check reception.|2
+Reception|Does the unit receive the signal?|For infrared, try one ordinary command with a clear line of sight. Check the exact model for other controller types.
+Indicator or visible mode changes|There was a response on this attempt. If the cycle still fails to start, use the no-start path.|-
+No visible acknowledgement|An absent beep is not proof. Note what the manual expects and compare with another available control.|3
+Comparison|Does an already configured control work?|Observe whether a compatible control already in use gets a response. Do not pair, reset or open anything to test.
+Other control works|Check the first control's compatibility and reception before replacing anything.|-
+No response or no other control|Record the model, attempts and indicators. The receiver or control board is not proven faulty.|-
+
+Slows near the setpoint|Cooling|Air was cool and flow dropped as the room approached the setpoint. This is different from never cooling.|A change in fan speed alone is not proof of a fault.
+Temperature|Does the slowdown coincide with the setpoint?|Compare room temperature, setpoint and timing without taking the room reading in the supply jet.
+Near the setpoint|Observe whether airflow recovers when the room calls for more cooling.|2
+Far from the setpoint|Do not attribute it to normal setpoint control. Check actual mode and fan settings.|3
+Recovery|Does airflow recover when the room warms?|Use normal operation already observed. Do not force a new start.
+Cool airflow returns|Compare the pattern with documented modulation for the exact model.|-
+No recovery despite new demand|Check the operating mode and settings before examining performance.|3
+Mode|Does the selected mode explain the lower flow?|Record mode, fan setting and automatic functions, plus any indicator.
+Matches the selected mode|Document the observation and see whether normal operation restores comfort.|-
+Settings are correct but the room does not recover|Use the no-cooling path to compare airflow and paired air temperatures.|-
+
+Indoor fan speed does not change|Controls|The remote display changes but airflow seems the same. Separate a mode limit from a failed response.|Do not insert fingers, tape or tools into the outlet.
+Mode|Can the fan speed be adjusted in this mode?|Read the mode and fan symbol and check for silent, automatic or dry operation.
+Manual says this mode fixes the speed|This is a documented limitation, not evidence of a fan fault.|-
+Fan speed is adjustable in this mode|Compare two allowed settings and look for the model's expected acknowledgement.|2
+Response|Does the unit acknowledge the speed change?|Observe the acknowledgement specified in the manual without repeatedly sending commands.
+Command appears to be received|Compare the flow with the same mode, direction and observation point.|3
+Expected acknowledgement absent|Use the remote-control path to separate sending from reception before blaming the fan.|-
+Airflow|Does the airflow change under the same conditions?|Compare two permitted levels in the same mode and direction.
+Yes, flow changes|The response is present. If output is still poor, use the cooling performance path.|-
+No change in a mode that allows it|Document levels, mode and response, and follow the exact manufacturer's procedure.|-
+
+Air vanes ignore the control|Controls|There is airflow, but its direction or swing does not follow the command.|Never move the vanes by hand or insert anything in the outlet.
+Function|Is the problem a fixed position or a swing setting?|Identify the direction and axis actually available on the specific model.
+This motion is not supported|No such movement should be expected. Use the documented functions only.|-
+This motion is supported|Check whether the current mode restricts vane movement.|2
+Mode|Is the vane position allowed in this mode?|Compare mode and fan speed with the manual's allowed motion. Note any heating or defrost pause.
+Position matches a documented restriction|The setting explains the movement limit. Do not force the vane.|-
+Position does not match the allowed range|Look for a visible obstruction, misalignment or no response without opening the unit.|3
+Position|Is the vane skewed, stationary or scraping?|Do not deliberately reproduce an impact or scraping sound. Record how it responds to ordinary commands already attempted.
+Hits, scrapes or looks skewed|Stop testing and document the position. Do not attempt to realign it manually.|-
+Stays still without visible interference|Follow the procedure for the exact model; position alone does not identify a motor or board fault.|-
+
+One multi-split unit remains in standby|Controls|At least one indoor unit runs. Confirm whether they share the same outdoor unit.|Check the actual model's supported modes and indicator patterns, not a different multi-split family.
+System|Are both indoor units connected to the same multi-split?|Identify unit pairings from the equipment documents. Do not follow concealed pipes or enter inaccessible areas.
+Yes, same outdoor unit|Compare the demand modes of the two indoor units.|2
+Pairing is unknown|Find the installation record before assuming a mode conflict. Use the no-start path if units are independent.|-
+Modes|Do the requested modes conflict on this system?|Compare actual demand and the function of Auto with the manufacturer's mode table.
+Modes are incompatible on this model|Compare the expected standby indication and which demand came last.|3
+Modes are already compatible|Look for the affected unit's exact indication without assuming a mode conflict.|3
+Signal|Does the signal match documented standby?|Compare the pattern, model and state of the other units.
+Matches standby and works with compatible modes|The behaviour fits the multi-split control logic. This observation does not identify a part to replace.|-
+Different signal or persistent standby with compatible requests|Record all unit states and the exact signal for the model-specific procedure.|-
+
+Starts without a remote command|Controls|Compare the time of the start with existing schedules and any known restoration of power.|Do not disconnect and reconnect power to provoke an automatic restart.
+Time|Does the start match an active schedule?|Check clock, day and start timers, including any programme already configured in an app.
+Matching programme found|The timing fits the programme. Confirm the day and time before treating it as a fault.|-
+No matching programme|Look for an already-known interruption of the supply. Do not create one to test.|2
+Power|Was there a known outage before it restarted?|Use an existing record such as a reset clock or stored notification. Compare with the automatic restart instructions.
+Model documents restart in those conditions|Record the state and mode before the interruption if known.|-
+Outage is unknown or does not explain it|Record the time, mode and controls that were already configured.|3
+Evidence|Did a cycle actually start, and was another control active?|Compare airflow and mode with configured controllers or automations. Do not change accounts or pairings for a test.
+Another authorised control matches the time|Check its existing event or programme before changing anything.|-
+Start remains unexplained|Record timing, mode and the state of both units for the manufacturer's procedure.|-

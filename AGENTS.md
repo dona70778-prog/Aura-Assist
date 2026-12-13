@@ -14,7 +14,7 @@ Prima di creare o modificare una tavola, aprire https://climatizzatorivis.lovabl
 - Il generatore e la prova browser sono in `Sviluppo-percorsi`. Verificare sempre resa mobile e desktop, Indietro, Continua, reset e calcolo ripresa meno mandata.
 
 ## Obiettivo e perimetro
-Aura Assist è una guida visiva per tecnici della climatizzazione: dal sintomo a un'osservazione o misura, poi alla verifica successiva. Non è un elenco generico di cause, un manuale utente, né un'app che assegna un guasto a partire da un solo dato. È un progetto separato da AppTecnico e iCarus Assist. Per ora sviluppare le tavole e il prototipo browser; non creare APK, release o pubblicazioni senza una nuova richiesta.
+Aura Assist è una guida visiva per tecnici della climatizzazione: dal sintomo a un'osservazione o misura, poi alla verifica successiva. Non è un elenco generico di cause, un manuale utente, né un'app che assegna un guasto a partire da un solo dato. È un progetto separato da AppTecnico e iCarus Assist. Il catalogo browser resta la base dei contenuti; App-Android contiene il wrapper Flutter. Non creare o pubblicare una release senza una nuova richiesta. Conservare lo stesso pacchetto e certificato. Aggiornare insieme il catalogo italiano e quello inglese; mantenere il logo originale e il solo tasto Aggiorna collegato alle release GitHub ufficiali.
 
 ## Base da aprire prima di modificare
 - `Tavole/Aura-Assist-mappa-confronto.png` è il riferimento grafico approvato. Confrontare con questa tavola prima e dopo ogni nuova impaginazione.

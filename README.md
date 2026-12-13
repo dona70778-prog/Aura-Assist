@@ -1,10 +1,19 @@
 # Aura Assist
 
-Progetto separato per consultare i guasti dei climatizzatori con tavole illustrate. Stato: prototipo web offline collaudato; app Android v1.0.0 pubblicata come [Release GitHub](https://github.com/dona70778-prog/aura-assist/releases/tag/v1.0.0) su richiesta esplicita (13/12/2026).
+**Italiano** · [English](README.en.md)
+
+**Guida illustrata per tecnici della climatizzazione.** Parti dal sintomo, osserva i dettagli e scegli la verifica successiva in base a quello che trovi.
+
+- **15 percorsi offline** con primi piani, esiti condizionali e riferimenti ai manuali del produttore.
+- **Ricerca per sintomo e categoria**: raffreddamento, riscaldamento, condensa, rumore, qualità dell’aria e comandi.
+- **Italiano e inglese** nell’app Android, incluse le diagnosi.
+- **Aggiorna** cerca le versioni ufficiali su GitHub e, dopo i controlli, passa l’installazione ad Android. I manuali si aprono nel browser.
 
 ## App Android
 
-`App-Android/` contiene il wrapper Flutter + WebView del catalogo approvato. L'APK firmato v1.0.0 (`AuraAssist-Android-v1.0.0.apk`, 52,5 MB) è allegato alla Release; il keystore di firma resta solo sul PC e non va pubblicato. Build e aggiornamento del contenuto: `App-Android/README.md`.
+[Download Android e note di rilascio](https://github.com/dona70778-prog/aura-assist/releases)
+
+`App-Android/` contiene l’app Flutter e i cataloghi offline. La firma resta sul PC. Build, identità del pacchetto e aggiornamento del contenuto sono documentati in [App-Android/README.md](App-Android/README.md).
 
 ## Da dove partire
 
