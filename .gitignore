@@ -1,0 +1,22 @@
+# Segreti di firma: mai nel repository pubblico
+App-Android/aura-assist.keystore
+App-Android/android/key.properties
+
+# Artefatti di build
+App-Android/.dart_tool/
+App-Android/.idea/
+App-Android/build/
+App-Android/android/.gradle/
+App-Android/android/app/build/
+App-Android/android/build/
+App-Android/android/local.properties
+
+# Copia di collaudo con test iniettato (non fa parte della consegna)
+Sviluppo-percorsi/collaudo-catalogo-15.html
+
+# File di sistema
+Thumbs.db
+desktop.ini
+
+# APK (pubblicati solo come asset della GitHub Release)
+*.apk
