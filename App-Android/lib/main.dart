@@ -5,6 +5,162 @@ import 'package:webview_flutter/webview_flutter.dart';
 
 import 'updates.dart';
 
+/// Dati statici delle 15 mappe per ricerca nativa, preferiti, cronologia
+const List<MapItem> _mapItems = [
+  MapItem(
+    number: 1,
+    file: '01.html',
+    title: 'Si ferma nelle ore più calde',
+    subtitle: 'Unità esterna inverter · dal sintomo alla prossima osservazione',
+    category: 'Raffreddamento',
+    tags: 'si ferma nelle ore piu calde raffreddamento diagnosi 01 arresto sotto carico',
+  ),
+  MapItem(
+    number: 2,
+    file: '02.html',
+    title: 'Funziona, ma non raffredda',
+    subtitle: 'Unità interna inverter · dal sintomo alla prossima osservazione',
+    category: 'Raffreddamento',
+    tags: 'funziona ma non raffredda raffreddamento diagnosi 02 split interno',
+  ),
+  MapItem(
+    number: 3,
+    file: '03.html',
+    title: 'Gocciola dallo split',
+    subtitle: 'Unità interna · dal sintomo alla prossima osservazione',
+    category: 'Condensa',
+    tags: 'gocciola dallo split condensa diagnosi 03 acqua sotto lo split',
+  ),
+  MapItem(
+    number: 4,
+    file: '04.html',
+    title: 'Si accende ma non parte',
+    subtitle: 'Unità interna inverter · dal sintomo alla prossima osservazione',
+    category: 'Comandi',
+    tags: 'si accende ma non parte comandi diagnosi 04 avvio split inverter',
+  ),
+  MapItem(
+    number: 5,
+    file: '05.html',
+    title: 'In riscaldamento smette di soffiare',
+    subtitle: 'Unità esterna inverter · dal sintomo alla prossima osservazione',
+    category: 'Riscaldamento',
+    tags: 'in riscaldamento smette di soffiare riscaldamento diagnosi 05',
+  ),
+  MapItem(
+    number: 6,
+    file: '06.html',
+    title: 'Si forma ghiaccio sull\'unità esterna',
+    subtitle: 'Unità esterna inverter · dal sintomo alla prossima osservazione',
+    category: 'Riscaldamento',
+    tags: 'si forma ghiaccio sull unita esterna riscaldamento diagnosi 06',
+  ),
+  MapItem(
+    number: 7,
+    file: '07.html',
+    title: 'Gocciola dall\'unità esterna',
+    subtitle: 'Unità esterna inverter · dal sintomo alla prossima osservazione',
+    category: 'Condensa',
+    tags: 'gocciola dall unita esterna condensa diagnosi 07',
+  ),
+  MapItem(
+    number: 8,
+    file: '08.html',
+    title: 'Fa rumore durante il ciclo',
+    subtitle: 'Unità esterna/inverter · dal sintomo alla prossima osservazione',
+    category: 'Rumore',
+    tags: 'fa rumore durante il ciclo rumore diagnosi 08',
+  ),
+  MapItem(
+    number: 9,
+    file: '09.html',
+    title: 'Esce cattivo odore dallo split',
+    subtitle: 'Unità interna · dal sintomo alla prossima osservazione',
+    category: 'Qualità dell\'aria',
+    tags: 'esce cattivo odore dallo split qualita dell aria diagnosi 09',
+  ),
+  MapItem(
+    number: 10,
+    file: '10.html',
+    title: 'Il telecomando non comanda lo split',
+    subtitle: 'Comando e ricezione · dal sintomo alla prossima osservazione',
+    category: 'Comandi',
+    tags: 'il telecomando non comanda lo split comandi diagnosi 10',
+  ),
+  MapItem(
+    number: 11,
+    file: '11.html',
+    title: 'Vicino alla temperatura impostata rallenta',
+    subtitle: 'Unità interna · dal sintomo alla prossima osservazione',
+    category: 'Raffreddamento',
+    tags: 'vicino alla temperatura impostata rallenta raffreddamento diagnosi 11',
+  ),
+  MapItem(
+    number: 12,
+    file: '12.html',
+    title: 'Non cambia la velocità della ventola interna',
+    subtitle: 'Comando e risposta unità · dal sintomo alla prossima osservazione',
+    category: 'Comandi',
+    tags: 'non cambia la velocita della ventola interna comandi diagnosi 12',
+  ),
+  MapItem(
+    number: 13,
+    file: '13.html',
+    title: 'Le alette non seguono il comando',
+    subtitle: 'Direzione flusso e riscontro · dal sintomo alla prossima osservazione',
+    category: 'Comandi',
+    tags: 'le alette non seguono il comando comandi diagnosi 13',
+  ),
+  MapItem(
+    number: 14,
+    file: '14.html',
+    title: 'Nel multisplit un\'unità resta in attesa',
+    subtitle: 'Impianto, modi e stato · dal sintomo alla prossima osservazione',
+    category: 'Comandi',
+    tags: 'nel multisplit un unita resta in attesa comandi diagnosi 14',
+  ),
+  MapItem(
+    number: 15,
+    file: '15.html',
+    title: 'Riparte senza toccare il telecomando',
+    subtitle: 'Timer, rete e indizi · dal sintomo alla prossima osservazione',
+    category: 'Comandi',
+    tags: 'riparte senza toccare il telecomando comandi diagnosi 15 timer rete indizi',
+  ),
+];
+
+/// Modello dati per una mappa
+class MapItem {
+  final int number;
+  final String file;
+  final String title;
+  final String subtitle;
+  final String category;
+  final String tags;
+
+  const MapItem({
+    required this.number,
+    required this.file,
+    required this.title,
+    required this.subtitle,
+    required this.category,
+    required this.tags,
+  });
+
+  String get displayTitle => 'Mappa ${number.toString().padLeft(2, '0')} · $title';
+  String get assetPath => 'assets/mappe-stile/$file';
+
+  bool matches(String query) {
+    final q = query.toLowerCase().trim();
+    if (q.isEmpty) return true;
+    return title.toLowerCase().contains(q) ||
+        subtitle.toLowerCase().contains(q) ||
+        category.toLowerCase().contains(q) ||
+        tags.toLowerCase().contains(q) ||
+        number.toString() == q;
+  }
+}
+
 void main() => runApp(const AuraAssistApp());
 
 class AuraAssistApp extends StatefulWidget {
@@ -186,9 +342,20 @@ class _HomePageState extends State<HomePage> {
   bool get _en => _language == 'en';
   String t(String it, String en) => _en ? en : it;
 
+  // Nuove funzionalità: preferiti, cronologia, ricerca
+  final Set<int> _favorites = {};
+  final List<int> _recent = [];
+  static const int _maxRecent = 5;
+  String _mapSearchQuery = '';
+  bool _showMapSearch = false;
+  final TextEditingController _mapSearchController = TextEditingController();
+  late final FocusNode _mapSearchFocus;
+
   @override
   void initState() {
     super.initState();
+    _mapSearchFocus = FocusNode();
+    _loadPrefs();
     _catalogController = WebViewController()
       ..setJavaScriptMode(JavaScriptMode.unrestricted)
       ..setBackgroundColor(const Color(0xFFF4F7FB))
@@ -252,6 +419,120 @@ class _HomePageState extends State<HomePage> {
         ),
       );
     _start();
+  }
+
+  @override
+  void dispose() {
+    _mapSearchController.dispose();
+    _mapSearchFocus.dispose();
+    super.dispose();
+  }
+
+  Future<void> _loadPrefs() async {
+    final prefs = await SharedPreferences.getInstance();
+    final favs = prefs.getStringList('favorites') ?? [];
+    final recents = prefs.getStringList('recent') ?? [];
+    setState(() {
+      _favorites.addAll(favs.map(int.parse));
+      _recent.addAll(recents.map(int.parse));
+    });
+  }
+
+  Future<void> _savePrefs() async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setStringList(
+        'favorites', _favorites.map((e) => e.toString()).toList());
+    await prefs.setStringList(
+        'recent', _recent.map((e) => e.toString()).toList());
+  }
+
+  void _toggleFavorite(int mapNumber) {
+    setState(() {
+      if (_favorites.contains(mapNumber)) {
+        _favorites.remove(mapNumber);
+      } else {
+        _favorites.add(mapNumber);
+      }
+    });
+    _savePrefs();
+  }
+
+  void _addToRecent(int mapNumber) {
+    setState(() {
+      _recent.remove(mapNumber);
+      _recent.insert(0, mapNumber);
+      if (_recent.length > _maxRecent) _recent.removeLast();
+    });
+    _savePrefs();
+  }
+
+  void _navigateToMap(int mapNumber) {
+    if (mapNumber < 1 || mapNumber > 15) return;
+    final file = 'assets/mappe-stile/${mapNumber.toString().padLeft(2, '0')}.html';
+    _addToRecent(mapNumber);
+    if (_currentIndex != 1) {
+      setState(() => _currentIndex = 1);
+    }
+    _mapController.loadFlutterAsset(file);
+    _mapSearchController.clear();
+    setState(() {
+      _mapSearchQuery = '';
+      _showMapSearch = false;
+    });
+    _mapSearchFocus.unfocus();
+  }
+
+  List<MapItem> get _filteredMaps {
+    if (_mapSearchQuery.isEmpty) return _mapItems;
+    return _mapItems.where((m) => m.matches(_mapSearchQuery)).toList();
+  }
+
+  List<MapItem> get _favoriteMaps =>
+      _mapItems.where((m) => _favorites.contains(m.number)).toList();
+
+  List<MapItem> get _recentMaps =>
+      _recent.map((n) => _mapItems.firstWhere((m) => m.number == n)).toList();
+
+  Future<void> _start() async {
+    try {
+      final info = await _platform.invokeMapMethod<String, String>('info');
+      if (!mounted) return;
+      setState(() {
+        _language = info?['language'] == 'en' ? 'en' : 'it';
+        _version = info?['version'] ?? '';
+      });
+    } catch (_) {
+      /* The offline catalogue still opens. */
+    }
+    if (mounted) await _loadCurrent();
+  }
+
+  Future<void> _loadCurrent() async {
+    if (_currentIndex == 0) {
+      setState(() {
+        _catalogReady = false;
+        _catalogFailed = false;
+        _catalogLoading = true;
+      });
+      try {
+        await _catalogController.loadFlutterAsset(
+          _en ? 'assets/catalogo-15-en.html' : 'assets/catalogo-15.html',
+        );
+      } catch (_) {
+        if (mounted) setState(() => _catalogFailed = true);
+      }
+    } else {
+      setState(() {
+        _mapReady = false;
+        _mapFailed = false;
+        _mapLoading = true;
+      });
+      try {
+        await _mapController.loadFlutterAsset('assets/mappe-stile/index.html');
+      } catch (_) {
+        if (mounted) setState(() => _mapFailed = true);
+      }
+    }
   }
 
   Future<void> _injectThemeStyles(WebViewController controller) async {
@@ -370,48 +651,6 @@ class _HomePageState extends State<HomePage> {
       return NavigationDecision.prevent;
     }
     return NavigationDecision.prevent;
-  }
-
-  Future<void> _start() async {
-    try {
-      final info = await _platform.invokeMapMethod<String, String>('info');
-      if (!mounted) return;
-      setState(() {
-        _language = info?['language'] == 'en' ? 'en' : 'it';
-        _version = info?['version'] ?? '';
-      });
-    } catch (_) {
-      /* The offline catalogue still opens. */
-    }
-    if (mounted) await _loadCurrent();
-  }
-
-  Future<void> _loadCurrent() async {
-    if (_currentIndex == 0) {
-      setState(() {
-        _catalogReady = false;
-        _catalogFailed = false;
-        _catalogLoading = true;
-      });
-      try {
-        await _catalogController.loadFlutterAsset(
-          _en ? 'assets/catalogo-15-en.html' : 'assets/catalogo-15.html',
-        );
-      } catch (_) {
-        if (mounted) setState(() => _catalogFailed = true);
-      }
-    } else {
-      setState(() {
-        _mapReady = false;
-        _mapFailed = false;
-        _mapLoading = true;
-      });
-      try {
-        await _mapController.loadFlutterAsset('assets/mappe-stile/index.html');
-      } catch (_) {
-        if (mounted) setState(() => _mapFailed = true);
-      }
-    }
   }
 
   Future<void> _openExternal(Uri uri) async {
@@ -606,6 +845,27 @@ class _HomePageState extends State<HomePage> {
               ),
             ),
           ),
+          if (!isCatalog) ...[
+            IconButton(
+              tooltip: _showMapSearch ? t('Chiudi ricerca', 'Close search') : t('Cerca mappe', 'Search maps'),
+              onPressed: () => setState(() {
+                _showMapSearch = !_showMapSearch;
+                if (!_showMapSearch) {
+                  _mapSearchController.clear();
+                  _mapSearchQuery = '';
+                  _mapSearchFocus.unfocus();
+                } else {
+                  _mapSearchFocus.requestFocus();
+                }
+              }),
+              icon: Icon(_showMapSearch ? Icons.close : Icons.search, size: 22),
+            ),
+            IconButton(
+              tooltip: t('Navigazione rapida', 'Quick navigation'),
+              onPressed: _showQuickNavDialog,
+              icon: const Icon(Icons.keyboard, size: 22),
+            ),
+          ],
           IconButton(
             tooltip: t('Condividi', 'Share'),
             onPressed: ready ? _shareCurrentPage : null,
@@ -692,6 +952,29 @@ class _HomePageState extends State<HomePage> {
               ),
             if (ready && isCatalog && _catalogController != controller)
               Positioned.fill(child: Container()), // placeholder
+
+            // Search overlay for Maps tab
+            if (!isCatalog && _showMapSearch)
+              _MapSearchOverlay(
+                controller: _mapSearchController,
+                focusNode: _mapSearchFocus,
+                query: _mapSearchQuery,
+                onQueryChanged: (v) => setState(() => _mapSearchQuery = v),
+                onClose: () => setState(() {
+                  _showMapSearch = false;
+                  _mapSearchController.clear();
+                  _mapSearchQuery = '';
+                  _mapSearchFocus.unfocus();
+                }),
+                filteredMaps: _filteredMaps,
+                favoriteMaps: _favoriteMaps,
+                recentMaps: _recentMaps,
+                favorites: _favorites,
+                onToggleFavorite: _toggleFavorite,
+                onNavigate: _navigateToMap,
+                isDark: isDark,
+                t: t,
+              ),
           ],
         ),
       ),
@@ -712,6 +995,499 @@ class _HomePageState extends State<HomePage> {
             tooltip: t('Mappe visive stile poster', 'Poster-style visual maps'),
           ),
         ],
+      ),
+    );
+  }
+
+  void _showQuickNavDialog() {
+    showDialog(
+      context: context,
+      builder: (context) => _QuickNavDialog(
+        mapItems: _mapItems,
+        favorites: _favorites,
+        onNavigate: _navigateToMap,
+        onToggleFavorite: _toggleFavorite,
+        isDark: Theme.of(context).brightness == Brightness.dark,
+        t: t,
+      ),
+    );
+  }
+}
+
+/// Overlay di ricerca nativa per la tab Mappe
+class _MapSearchOverlay extends StatelessWidget {
+  final TextEditingController controller;
+  final FocusNode focusNode;
+  final String query;
+  final ValueChanged<String> onQueryChanged;
+  final VoidCallback onClose;
+  final List<MapItem> filteredMaps;
+  final List<MapItem> favoriteMaps;
+  final List<MapItem> recentMaps;
+  final Set<int> favorites;
+  final ValueChanged<int> onToggleFavorite;
+  final ValueChanged<int> onNavigate;
+  final bool isDark;
+  final String Function(String, String) t;
+
+  const _MapSearchOverlay({
+    required this.controller,
+    required this.focusNode,
+    required this.query,
+    required this.onQueryChanged,
+    required this.onClose,
+    required this.filteredMaps,
+    required this.favoriteMaps,
+    required this.recentMaps,
+    required this.favorites,
+    required this.onToggleFavorite,
+    required this.onNavigate,
+    required this.isDark,
+    required this.t,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final bgColor = isDark ? const Color(0xFF0B1D30) : const Color(0xFFF4F7FB);
+    final cardColor = isDark ? const Color(0xFF122840) : Colors.white;
+    final borderColor = isDark ? Colors.grey[800]! : Colors.grey[300]!;
+    final textColor = isDark ? Colors.white : const Color(0xFF0B2135);
+    final mutedColor = isDark ? Colors.white60 : Colors.grey[600];
+    final accentColor = const Color(0xFF172A43);
+
+    return Positioned.fill(
+      child: Material(
+        color: bgColor.withValues(alpha: 0.98),
+        child: SafeArea(
+          child: Column(
+            children: [
+              // Search bar
+              Container(
+                padding: const EdgeInsets.fromLTRB(16, 12, 16, 8),
+                decoration: BoxDecoration(
+                  color: bgColor,
+                  border: Border(bottom: BorderSide(color: borderColor)),
+                ),
+                child: Row(
+                  children: [
+                    Expanded(
+                      child: TextField(
+                        controller: controller,
+                        focusNode: focusNode,
+                        autofocus: true,
+                        style: TextStyle(color: textColor, fontSize: 16),
+                        decoration: InputDecoration(
+                          hintText: t('Cerca sintomo, categoria o numero...', 'Search symptom, category, or number...'),
+                          hintStyle: TextStyle(color: mutedColor),
+                          prefixIcon: Icon(Icons.search, color: mutedColor),
+                          border: OutlineInputBorder(
+                            borderRadius: BorderRadius.circular(12),
+                            borderSide: BorderSide(color: borderColor),
+                          ),
+                          enabledBorder: OutlineInputBorder(
+                            borderRadius: BorderRadius.circular(12),
+                            borderSide: BorderSide(color: borderColor),
+                          ),
+                          focusedBorder: OutlineInputBorder(
+                            borderRadius: BorderRadius.circular(12),
+                            borderSide: BorderSide(color: accentColor, width: 2),
+                          ),
+                          filled: true,
+                          fillColor: cardColor,
+                          contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+                        ),
+                        onChanged: onQueryChanged,
+                        onSubmitted: (_) => focusNode.unfocus(),
+                      ),
+                    ),
+                    const SizedBox(width: 8),
+                    IconButton(
+                      tooltip: t('Chiudi', 'Close'),
+                      onPressed: onClose,
+                      icon: const Icon(Icons.close, size: 24),
+                      style: IconButton.styleFrom(
+                        backgroundColor: cardColor,
+                        foregroundColor: textColor,
+                        minimumSize: const Size(48, 48),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              // Results
+              Expanded(
+                child: ListView(
+                  padding: const EdgeInsets.all(16),
+                  children: [
+                    if (favoriteMaps.isNotEmpty) ...[
+                      _SearchSectionHeader(
+                        title: t('Preferiti', 'Favorites'),
+                        count: favoriteMaps.length,
+                        icon: Icons.star,
+                        isDark: isDark,
+                      ),
+                      const SizedBox(height: 8),
+                      ...favoriteMaps.map((m) => _MapSearchTile(
+                        map: m,
+                        isFavorite: true,
+                        onTap: () => onNavigate(m.number),
+                        onToggleFavorite: () => onToggleFavorite(m.number),
+                        isDark: isDark,
+                      )),
+                      const SizedBox(height: 16),
+                    ],
+                    if (recentMaps.isNotEmpty) ...[
+                      _SearchSectionHeader(
+                        title: t('Recenti', 'Recent'),
+                        count: recentMaps.length,
+                        icon: Icons.history,
+                        isDark: isDark,
+                      ),
+                      const SizedBox(height: 8),
+                      ...recentMaps.map((m) => _MapSearchTile(
+                        map: m,
+                        isFavorite: favorites.contains(m.number),
+                        onTap: () => onNavigate(m.number),
+                        onToggleFavorite: () => onToggleFavorite(m.number),
+                        isDark: isDark,
+                      )),
+                      const SizedBox(height: 16),
+                    ],
+                    _SearchSectionHeader(
+                      title: query.isEmpty ? t('Tutte le mappe', 'All maps') : t('Risultati', 'Results'),
+                      count: filteredMaps.length,
+                      icon: query.isEmpty ? Icons.map : Icons.filter_list,
+                      isDark: isDark,
+                    ),
+                    const SizedBox(height: 8),
+                    if (filteredMaps.isEmpty)
+                      Padding(
+                        padding: const EdgeInsets.symmetric(vertical: 32),
+                        child: Center(
+                          child: Text(
+                            t('Nessuna mappa trovata', 'No maps found'),
+                            style: TextStyle(color: mutedColor, fontSize: 16),
+                          ),
+                        ),
+                      )
+                    else
+                      ...filteredMaps.map((m) => _MapSearchTile(
+                        map: m,
+                        isFavorite: favorites.contains(m.number),
+                        onTap: () => onNavigate(m.number),
+                        onToggleFavorite: () => onToggleFavorite(m.number),
+                        isDark: isDark,
+                      )),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Tile per una mappa nella ricerca
+class _MapSearchTile extends StatelessWidget {
+  final MapItem map;
+  final bool isFavorite;
+  final VoidCallback onTap;
+  final VoidCallback onToggleFavorite;
+  final bool isDark;
+
+  const _MapSearchTile({
+    required this.map,
+    required this.isFavorite,
+    required this.onTap,
+    required this.onToggleFavorite,
+    required this.isDark,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final cardColor = isDark ? const Color(0xFF122840) : Colors.white;
+    final borderColor = isDark ? Colors.grey[800]! : Colors.grey[300]!;
+    final textColor = isDark ? Colors.white : const Color(0xFF0B2135);
+    final mutedColor = isDark ? Colors.white60 : Colors.grey[600];
+    final accentColor = const Color(0xFF172A43);
+
+    return Card(
+      color: cardColor,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(12),
+        side: BorderSide(color: borderColor),
+      ),
+      margin: const EdgeInsets.only(bottom: 8),
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(12),
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Row(
+            children: [
+              Container(
+                width: 44,
+                height: 44,
+                decoration: BoxDecoration(
+                  color: accentColor.withValues(alpha: 0.12),
+                  borderRadius: BorderRadius.circular(10),
+                ),
+                child: Center(
+                  child: Text(
+                    map.number.toString().padLeft(2, '0'),
+                    style: TextStyle(
+                      fontSize: 16,
+                      fontWeight: FontWeight.w800,
+                      color: accentColor,
+                    ),
+                  ),
+                ),
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      map.title,
+                      style: TextStyle(
+                        fontSize: 15,
+                        fontWeight: FontWeight.w700,
+                        color: textColor,
+                      ),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      map.subtitle,
+                      style: TextStyle(
+                        fontSize: 13,
+                        color: mutedColor,
+                      ),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                    const SizedBox(height: 4),
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                      decoration: BoxDecoration(
+                        color: accentColor.withValues(alpha: 0.12),
+                        borderRadius: BorderRadius.circular(6),
+                      ),
+                      child: Text(
+                        map.category,
+                        style: TextStyle(
+                          fontSize: 11,
+                          fontWeight: FontWeight.w600,
+                          color: accentColor,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              IconButton(
+                tooltip: isFavorite ? 'Rimuovi dai preferiti' : 'Aggiungi ai preferiti',
+                onPressed: onToggleFavorite,
+                icon: Icon(
+                  isFavorite ? Icons.star : Icons.star_border,
+                  color: isFavorite ? Colors.amber : mutedColor,
+                  size: 22,
+                ),
+                constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Header sezione ricerca
+class _SearchSectionHeader extends StatelessWidget {
+  final String title;
+  final int count;
+  final IconData icon;
+  final bool isDark;
+
+  const _SearchSectionHeader({
+    required this.title,
+    required this.count,
+    required this.icon,
+    required this.isDark,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final mutedColor = isDark ? Colors.white60 : Colors.grey[600];
+    final accentColor = const Color(0xFF172A43);
+
+    return Row(
+      children: [
+        Icon(icon, size: 18, color: accentColor),
+        const SizedBox(width: 8),
+        Text(
+          title,
+          style: TextStyle(
+            fontSize: 14,
+            fontWeight: FontWeight.w700,
+            color: accentColor,
+            letterSpacing: 0.05,
+          ),
+        ),
+        const SizedBox(width: 8),
+        Container(
+          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+          decoration: BoxDecoration(
+            color: accentColor.withValues(alpha: 0.12),
+            borderRadius: BorderRadius.circular(10),
+          ),
+          child: Text(
+            count.toString(),
+            style: TextStyle(
+              fontSize: 12,
+              fontWeight: FontWeight.w600,
+              color: accentColor,
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// Dialog navigazione rapida (tastierino 1-15)
+class _QuickNavDialog extends StatelessWidget {
+  final List<MapItem> mapItems;
+  final Set<int> favorites;
+  final ValueChanged<int> onNavigate;
+  final ValueChanged<int> onToggleFavorite;
+  final bool isDark;
+  final String Function(String, String) t;
+
+  const _QuickNavDialog({
+    required this.mapItems,
+    required this.favorites,
+    required this.onNavigate,
+    required this.onToggleFavorite,
+    required this.isDark,
+    required this.t,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final bgColor = isDark ? const Color(0xFF122840) : Colors.white;
+    final borderColor = isDark ? Colors.grey[800]! : Colors.grey[300]!;
+    final textColor = isDark ? Colors.white : const Color(0xFF0B2135);
+    final mutedColor = isDark ? Colors.white60 : Colors.grey[600];
+    final accentColor = const Color(0xFF172A43);
+
+    return Dialog(
+      backgroundColor: bgColor,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+      child: Padding(
+        padding: const EdgeInsets.all(20),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Row(
+              children: [
+                Icon(Icons.keyboard, color: accentColor, size: 24),
+                const SizedBox(width: 12),
+                Text(
+                  t('Navigazione rapida', 'Quick navigation'),
+                  style: TextStyle(
+                    fontSize: 18,
+                    fontWeight: FontWeight.w800,
+                    color: textColor,
+                  ),
+                ),
+                const Spacer(),
+                IconButton(
+                  onPressed: () => Navigator.pop(context),
+                  icon: Icon(Icons.close, color: mutedColor),
+                  constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+                ),
+              ],
+            ),
+            const SizedBox(height: 8),
+            Text(
+              t('Tocca un numero per aprire la mappa', 'Tap a number to open the map'),
+              style: TextStyle(fontSize: 13, color: mutedColor),
+            ),
+            const SizedBox(height: 16),
+            GridView.builder(
+              shrinkWrap: true,
+              physics: const NeverScrollableScrollPhysics(),
+              gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+                crossAxisCount: 3,
+                mainAxisSpacing: 12,
+                crossAxisSpacing: 12,
+                childAspectRatio: 1.1,
+              ),
+              itemCount: 15,
+              itemBuilder: (context, index) {
+                final num = index + 1;
+                final map = mapItems.firstWhere((m) => m.number == num);
+                final isFav = favorites.contains(num);
+
+                return InkWell(
+                  onTap: () {
+                    Navigator.pop(context);
+                    onNavigate(num);
+                  },
+                  onLongPress: () => onToggleFavorite(num),
+                  borderRadius: BorderRadius.circular(12),
+                  child: Container(
+                    decoration: BoxDecoration(
+                      color: isFav
+                          ? Colors.amber.withValues(alpha: 0.15)
+                          : accentColor.withValues(alpha: 0.08),
+                      borderRadius: BorderRadius.circular(12),
+                      border: Border.all(
+                        color: isFav ? Colors.amber : borderColor,
+                        width: isFav ? 2 : 1,
+                      ),
+                    ),
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Text(
+                          num.toString().padLeft(2, '0'),
+                          style: TextStyle(
+                            fontSize: 22,
+                            fontWeight: FontWeight.w800,
+                            color: isFav ? Colors.amber[700] : accentColor,
+                          ),
+                        ),
+                        const SizedBox(height: 4),
+                        Text(
+                          map.title,
+                          textAlign: TextAlign.center,
+                          style: TextStyle(
+                            fontSize: 10,
+                            fontWeight: FontWeight.w500,
+                            color: textColor,
+                          ),
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
+                        ),
+                        if (isFav) ...[
+                          const SizedBox(height: 4),
+                          Icon(Icons.star, size: 14, color: Colors.amber[700]),
+                        ],
+                      ],
+                    ),
+                  ),
+                );
+              },
+            ),
+          ],
+        ),
       ),
     );
   }
