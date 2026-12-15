@@ -1,0 +1,1 @@
+Start-Process "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" -ArgumentList "file:///C:/Users/dona7/OneDrive/Desktop/Aura Assist/Prototipo/mappe-stile/02.html"

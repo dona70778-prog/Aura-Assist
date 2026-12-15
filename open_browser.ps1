@@ -1,0 +1,1 @@
+Start-Process "C:\Program Files\Google\Chrome\Application\chrome.exe" -ArgumentList "file:///C:/Users/dona7/OneDrive/Desktop/Aura Assist/Prototipo/mappe-stile/02.html"
