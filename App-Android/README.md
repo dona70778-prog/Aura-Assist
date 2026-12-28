@@ -1,7 +1,7 @@
 # Aura Assist · App Android
 
 Wrapper Android (Flutter + WebView) del prototipo browser approvato
-`../Prototipo/Aura-Assist-catalogo-15.html`, copiato in `assets/catalogo-15.html`.
+`../Prototipo/Aura-Assist-catalogo-65.html`, copiato in `assets/catalogo-15.html`.
 L'app usa due cataloghi offline (italiano e inglese). Il selettore IT/EN ricorda l'ultima scelta. I collegamenti HTTPS ai manuali si aprono nel browser di sistema.
 
 ## Build
@@ -42,7 +42,7 @@ risale di due livelli fino alla radice di `App-Android`.
 
 ## Aggiornare il contenuto
 
-Il catalogo vive in `../Prototipo/Aura-Assist-catalogo-15.html`. Dopo ogni
+Il catalogo di questa release contiene 65 diagnosi e 398 esiti per lingua; le 15 mappe poster rimangono invariate. Il catalogo vive in `../Prototipo/Aura-Assist-catalogo-65.html`. Dopo ogni
 modifica al prototipo, ricopiare il file in `assets/catalogo-15.html` e
 recompilare l'APK. La versione in `pubspec.yaml` va aumentata a ogni rilascio.
 
